@@ -1,0 +1,66 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {},
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
+      "rules": {
+        "min_clearance": 0.15,
+        "min_silk_text_height": 1.0,
+        "min_silk_text_thickness": 0.15,
+        "min_track_width": 0.15,
+        "min_via_diameter": 0.4,
+        "min_through_hole_diameter": 0.2,
+        "min_via_annular_width": 0.1,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25,
+        "min_copper_edge_clearance": 0.3
+      },
+      "track_widths": [],
+      "via_dimensions": [],
+      "rule_severities": {
+        "missing_courtyard": "warning",
+        "track_not_centered_on_via": "warning",
+        "tuning_profile_track_geometries": "warning",
+        "footprint_filters_mismatch": "warning",
+        "footprint_type_mismatch": "warning"
+      }
+    }
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "talk.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.2,
+        "via_diameter": 0.4,
+        "via_drill": 0.2
+      }
+    ],
+    "meta": {
+      "version": 0
+    }
+  },
+  "pcbnew": {
+    "page_layout_descr_file": ""
+  },
+  "sheets": [],
+  "text_variables": {},
+  "erc": {
+    "rule_severities": {
+      "single_global_label": "warning",
+      "four_way_junction": "warning",
+      "simulation_model_issue": "warning",
+      "footprint_filter": "warning"
+    }
+  }
+}

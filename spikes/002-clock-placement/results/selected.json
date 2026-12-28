@@ -1,0 +1,51 @@
+{
+  "pcb": "b5c967fbf64b7233e1ed4dc47e30bfa691f74636a332152511528dd81dbb8589",
+  "moved": {
+    "TP5": [
+      36.73,
+      38.02,
+      0.0
+    ],
+    "R2": [
+      36.05,
+      36.27,
+      0.0
+    ]
+  },
+  "R2_angle_deg": 0.0,
+  "length_mm": 16.97021,
+  "branch_mm": 6.34052,
+  "ground_mm": 12.256,
+  "ground_pct": 72.22,
+  "longest_gap_mm": 2.21972,
+  "uncovered_spans_mm": [
+    0.48192,
+    1.54291,
+    0.46967,
+    2.21972
+  ],
+  "branch_ground_pct": 73.55,
+  "other_audio_return_pct": {
+    "BCLK": 23.99,
+    "LRCLK": 18.94,
+    "AUDIO_DIN": 50.67
+  },
+  "shield_pct": 71.84,
+  "min_gap": [
+    0.05,
+    "R14",
+    "R15"
+  ],
+  "local_gap": [
+    0.08,
+    "TP5",
+    "R2"
+  ],
+  "local_hull_mm2": 9.2954,
+  "box_slack_mm2": 0.0,
+  "rotated_slack_mm2": 1.3066,
+  "pcb_tracks_mm": 1465.1787,
+  "plated": 248,
+  "TP5_to_cap_axis_mm": 7.65593,
+  "TP5_under_cap_plan": true
+}

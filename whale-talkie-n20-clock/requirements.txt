@@ -1,0 +1,9 @@
+# Use with the KiCad MCP venv (pcbnew comes from the OS).
+kiutils==1.4.8
+gerbonara==1.6.3
+shapely==2.2.0
+Pillow==13.0.0
+PyMuPDF==2.3
+numpy==2.5.5
+trimesh==5.2.6
+manifold3d==4.0.0

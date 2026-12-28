@@ -1,0 +1,20 @@
+{
+  "ports_mm": [
+    [
+      23.65,
+      11.62
+    ],
+    [
+      50.7,
+      18.02
+    ]
+  ],
+  "spacing_mm": 27.7968,
+  "controlled_paths": [
+    "clock",
+    "data"
+  ],
+  "negative_controls": 10,
+  "optical_validation": false,
+  "microphone_tested": false
+}

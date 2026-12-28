@@ -1,0 +1,21 @@
+{
+  "F": {
+    "glyphs_and_marks": 87,
+    "expected": 87,
+    "min_ink_gap_mm": 0.1262,
+    "min_stroke_mm": 0.15,
+    "min_edge_mm": 0.379,
+    "min_mask_mm": 0.1604,
+    "min_drill_mm": 0.144,
+    "nominal_body_gap_mm": 0.1407
+  },
+  "B": {
+    "glyphs_and_marks": 317,
+    "expected": 317,
+    "min_ink_gap_mm": 0.1262,
+    "min_stroke_mm": 0.15,
+    "min_edge_mm": 0.4505,
+    "min_mask_mm": 0.2008,
+    "min_drill_mm": 0.1407
+  }
+}

@@ -1,0 +1,55 @@
+References,Order qty / unit,Install,Manufacturer,MPN,Value,Land pattern,JLC hint only,Purpose / qualification
+U1,1,SMT,Espressif,ESP32-MINI-1-N4,ESP32-MINI-1-N4,MINI1,C2980305,"Classic Bluetooth A2DP / HF / HID; 4 MB, integrated PCB antenna, no PSRAM"
+C1,1,SMT,Samsung Electro-Mechanics,CL31A226KPHNNNE,22u,C1206,C5672,radio reservoir
+C2 C35 C36 C37 C4 C5 C11 C12 C15 C21 C22 C34 C30,13,SMT,Samsung Electro-Mechanics,CL10B104KB8NNNC,100n,C0603,C1591,radio HF bypass; MK2 local bypass; U9 local bypass; U10 local bypass; U4 bypass; microphone bypass; DBVDD 4; DCVDD 6; MICVDD 19; headphone stability before disconnect; switch pin 1 bypass; window comparator decoupling
+R1 R2 R39 R42 R6 R16 R37 R32 R34 R35 R36,11,SMT,Yageo,RC0603FR-0710KL,10K,R0603,C98220,EN pull-up; flash strap; GPIO0 becomes MCLK after boot; Continuous request defaults off at reset; Missing or blank supervisor inhibits; force clock off when inhibited; charge disabled by default; both switch selects low at reset; window span; default cold inhibit; default hot inhibit; TI TS bias only; external window gates CE instead
+C3 C27,2,SMT,Samsung Electro-Mechanics,CL10B105KA8NNNC,1u,C0603,C29936,EN delay; U6 input
+U4,1,SMT,Nexperia,"74LVC2G125DP,125","74LVC2G125DP,125",SOT505,C513290,optical interlock gates both mic clock and return data; active-low OE on pins 1 and 7
+MK1 MK2,2,SMT,MEMSensing,MSM261DHT006,MSM261DHT006,MSM261DHT006,C51928215,"PDM top port; gasket to lid, not through PCB; Second top port; complementary PDM half-cycle"
+U9,1,SMT,Microchip,ATTINY202-SSNR,ATTINY202-SSNR,SOIC8,C2052951,Independent orange supervisor; program by fixture before testing audio
+U10,1,SMT,Texas Instruments,SN74LVC1G98DCKR,SN74LVC1G98DCKR,DCK6,C485081,Schmitt optical veto on both gates: disabled when dark OR unqualified
+D7,1,SMT,EKINGLUX,E6C0603SEAC1UDA,E6C0603SEAC1UDA,Orange,C375450,Orange only / dedicated light pipe
+Q3,1,SMT,Everlight,ALS-PT19-315C/L177/TR8,ALS-PT19-315C/L177/TR8,Optical,C146233,Sample light from D7 in baffled window
+R38,1,SMT,UNI-ROYAL,0603WAF3300T5E,330R,R0603,C23138,Orange current limit
+R40 R41 R3 R4 R5 R22,6,SMT,Yageo,RC0603FR-0747KL,47K,R0603,C105579,Dark or open sensor inhibits; Both buffers disabled if U10 floats; hold clock source low at reset; quiet receiver when inhibited; terminate undriven half cycles; GPIO35 high when contact opens
+R7,1,SMT,Yageo,RC0603FR-0733RL,33R,R0603,C108661,clock edge damping
+R8 R23,2,SMT,Yageo,RC0603FR-072K2L,2K2,R0603,C114662,key bias and contact load; limit detect contact current
+SW1,1,SMT,Omron,B3FS-1010P,B3FS-1010P,Thumb,C231324,0.98 N momentary PTT; housing-guided cap
+D1,1,SMT,Kingbright,APTF1616LSEEZGKQBKC,APTF1616LSEEZGKQBKC,APTF1616,C3019103,common anode; halo under thumb
+R9 R21 R24,3,SMT,Yageo,RC0603FR-071KL,1K,R0603,C22548,red sink; empty-jack return and output bleed; output bleed
+RN1,1,SMT,UNI-ROYAL,2D02WGF4700TCE,2x470R,Array2D02,C425354,"RGB green and blue; 1-4, 2-3 independent"
+J1,1,SMT,GCT,USB4135-GF-A,USB4135-GF-A,GCT_USB4135,C5438410,5 V charge only; bottom entry
+D2 D3,2,SMT,Texas Instruments,TPD2E2U06DRLR,TPD2E2U06DRLR,DRL5,C1972959,USB input and CC ESD
+RN2,1,SMT,UNI-ROYAL,4D02WGF5101TCE,4x5K1,Array4D02,C425290,USB-C Rd; 1-8 and 4-5 independent; inner elements unused
+U2,1,SMT,Texas Instruments,BQ25185DLHR,BQ25185DLHR,DLH10,C19725033,"single-cell power path, charge held off"
+C6 C10,2,SMT,Samsung Electro-Mechanics,CL21A106KAYNNNE,10u,C0805,C15850,system bypass; LDO output
+C7 C8 C9 C13 C14 C19 C20 C28,8,SMT,Samsung Electro-Mechanics,CL21A475KPFNNNE,4u7,C0805,C96454,cell bypass; USB bypass; LDO input; AVDD 23; CPVDD 7; VMIDC 21; MICBIAS 20 bypass only; no microphone; U6 output
+R14,1,SMT,Yageo,RC0603FR-072KL,2K,R0603,C105576,150 mA nominal programmed rate; disabled
+R15,1,SMT,Yageo,RC0603FR-0718KL,18K,R0603,C114610,4.2 V / ILIM500
+R17,0,DNP,Yageo,RC0603JR-070RL,0R,Link0603,,hold open until pack and thermal qualification
+RT1,1,HAND,Vishay,NTCLE413E2103F404A,NTCLE413E2103F404A,Leads,C17215901,10k 3435 K; 40 +/-5 mm leads; hand attach bead to cell; check reach and strain relief
+J2,1,SMT,XYECONN,XY-S2B-PH-SM4-TB,XY-S2B-PH-SM4-TB,XY_PH2,C54582899,left entry; lower + upper -; verify actual pack polarity
+U3,1,SMT,Diodes Inc.,AP2112K-3.3TRG1,AP2112K-3.3TRG1,SOT25,C51118,600 mA LDO; low battery dropout
+SW2,1,SMT,C&K / Littelfuse,JS102011SAQN,JS102011SAQN,Slide,C221660,"LDO enable; bottom right, left ON, right OFF (front view)"
+U5,1,SMT,Cirrus Logic,WM8904CGEFL/RV,WM8904CGEFL/RV,FL32,C323845,"QFN32 + grounded paddle; GPIO0 MCLK after boot; ADC, mic and line drivers off"
+C16 C17 C18,3,SMT,Murata,GRM188R61A225KE34D,2u2,C0603,C86013,fly 8–10; check effective C at 2 V; positive pump 11; check effective C at 2 V; negative pump 12; check effective C at 2 V
+R43 R44,2,SMT,Yageo,RC0603FR-0720RL,20R,R0603,C125758,headphone stability return
+U8,1,SMT,Texas Instruments,TS5A22362DRCR,TS5A22362DRCR,DRC0010J,C2673211,"GPIO4 low: ground both jack signals, isolate codec; high: pass stereo"
+U6,1,SMT,Diodes Inc.,AP2112K-1.8TRG1,AP2112K-1.8TRG1,SOT25,C176944,DAC core LDO
+RN3,1,SMT,UNI-ROYAL,4D03WGF2201T5E,4x2K2,Array4D03,C414564,I2C pull-ups; 1-8 and 4-5 independent; inner elements unused
+J3,1,SMT,XKB Connection,PJ-342B-TX-SMT,PJ-342B-TX-SMT,PJ342B,C388632,"3.5 mm TRRS stereo; 2 and 5 common, 3-4 closed empty, meter before powering"
+D4 D5 D6,3,SMT,Nexperia,"PESD5V0S1BA,115","PESD5V0S1BA,115",ESD323,C19224,bidirectional jack ESD
+U7,1,SMT,Texas Instruments,TLV7012DDFR,TLV7012DDFR,DDF8,C2871502,dual ratiometric battery temperature window
+Q1,1,SMT,Nexperia,"2N7002BKS,115","2N7002BKS,115",SC88,C68181,series conditional pull-down behind open R17
+R30 R31,2,SMT,Yageo,RC0603FR-0712KL,12K,R0603,C114659,external bead bias; window high side
+R33,1,SMT,Yageo,RC0603FR-0711KL,11K,R0603,C137801,window low side
+BT1,1,OFFBOARD,Adafruit,1578,Protected 1S 3.7 V 500 mAh,29 x 36 x 4.75 mm nominal; PH-2,,"Meter before mating: J2.1 negative, J2.2 positive. Do not rely on plug keying."
+ME6,3,CUSTOM,Concept / not released,,"M3 button head screw / ISO 7380-1, length TBD",,,"Rear entry; 5.7 mm head diameter x 1.65 high; candidate only, confirm length on the shell."
+ME7,3,CUSTOM,Concept / not released,,Short M3 female insert / 4.6 mm OD x 4 mm,,,Front shell only. Install before electronics; test the actual insert and plastic.
+PCB1,1,CUSTOM,Build to drawing,,whale-talkie N20,,,"2-layer FR-4, 1.6 mm, red mask, white legend, ENIG, lead free"
+ME1,1,CUSTOM,Concept / not released,,Grip with insulated cell tray and integral cord guide,,,Split covers for 58 mm PCB; insulated wire saddle at left relief and separate cord guide. Not released
+ME5,1,CUSTOM,Concept / not released,,Breakaway neck strap with soft doubled loop,,,Fit through polymer guide only; nonmetallic tail. Prototype only.
+ME2,1,CUSTOM,Concept / not released,,Guided thumb cap and light pipe,,,"20 mm dished cap over SW1, raised underside; central pusher, guide and stop required"
+ME3,1,CUSTOM,Concept / not released,,Dual gasket and mesh set,,,Independent seals for MK1 and MK2. Check compression and vent alignment
+ME8,1,CUSTOM,Concept / not released,,Isolated optical window,,,Reflect D7 into Q3 at window. Reject sunlight and D1. Not released
+ME4,1,CUSTOM,Concept / not released,,Cell restraint + NTC tape,,,Nonconductive padding; no cell compression or unsupported button loading

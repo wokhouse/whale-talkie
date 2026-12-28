@@ -1,0 +1,29 @@
+{
+  "wire_centers_mm": [
+    [
+      4.1,
+      29.76
+    ],
+    [
+      4.1,
+      31.76
+    ]
+  ],
+  "min_gap_inside_original_circle_mm": 0.2602,
+  "wire_to_wire_mm": 0.5,
+  "center_mm": [
+    3.03,
+    30.76
+  ],
+  "axis_offset_mm": 0.0,
+  "courtyard_gap_mm": 0.825,
+  "root_radius_mm": 2.6,
+  "depth_mm": 2.6035,
+  "example_wire_od_mm": 1.5,
+  "gauge_edge_gap_mm": 0.3605,
+  "copper_to_root_mm": [
+    0.3005,
+    0.3005
+  ],
+  "physical_fit_tested": false
+}

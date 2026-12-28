@@ -1,0 +1,72 @@
+{
+  "mount_bore_to_foil_mm": [
+    1.6585,
+    1.6585
+  ],
+  "rim_to_foil_mm": [
+    0.3005,
+    0.3005
+  ],
+  "slot_to_first_paste_mm": 2.605,
+  "slot_to_first_front_opening_mm": 2.0157,
+  "slot_to_exposed_front_copper_mm": 2.605,
+  "layers": 2,
+  "slot_mm": [
+    7.4,
+    4.2
+  ],
+  "bridge_min_mm": 2.1482,
+  "slot_to_copper_mm": 2.5086,
+  "slot_to_inlet_mm": 5.914,
+  "ground_under_module_shield_pct": 71.84,
+  "references": 98,
+  "size_mm": [
+    58,
+    58
+  ],
+  "radio": {
+    "mpn": "ESP32-MINI-1-N4",
+    "terminal_count": 55,
+    "apertures_each": 63,
+    "aperture_area_deltas_mm2": [
+      3e-06,
+      3e-06
+    ],
+    "antenna_rules": 2
+  },
+  "esp_body_mm": [
+    38.05,
+    25.4,
+    57.05,
+    38.6
+  ],
+  "esp_edge_clearance_mm": 3.0951,
+  "rear_paste_mm2": 0.0,
+  "rear_exposed_copper_mm2": 0.0,
+  "top_ports_mm": [
+    [
+      23.65,
+      11.62
+    ],
+    [
+      50.7,
+      18.02
+    ]
+  ],
+  "front_hand_leads": [
+    "RT1"
+  ],
+  "terminals": 374,
+  "numbered_lands": 382,
+  "routed_nets": 63,
+  "isolated_NCs": 42,
+  "conductors": 105,
+  "front_SMT": 89,
+  "rear_SMT": 0,
+  "segments": 924,
+  "vias": 248,
+  "plated": 248,
+  "nonplated": 7,
+  "minimum_via_bore_to_mask_mm": 0.1532,
+  "minimum_via_bore_to_paste_mm": 0.1628
+}

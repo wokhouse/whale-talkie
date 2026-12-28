@@ -1,0 +1,46 @@
+whale-talkie N20 + APLL clock variant — offline bench checks
+
+Hardware reference: whale-talkie-n20
+Baseline SHA256SUMS: 9b65cbd94f38b44faefb9612102f30215f4802c31339663ea7c13735312e4dd5
+Baseline ZIP: f052a095b85c74209b0b3480f713b9defb08fdb9fca5b5b0069ecfbe79643a60
+PCB SHA256: 3c1f142057844e54f413374e7c58138808fccdfe210cb5bd91f0994137437b22
+
+Only headphones/ firmware, its tests and documentation, this report, the
+package README and manifest differ. The board, schematic, placements, BOM,
+plots, guard and capture path match the sealed N20 inputs. 89 SMT, RT1 by
+hand, R17 DNP. KiCad 10.0.6: fresh ERC and refill DRC in a disposable copy;
+zero violations, opens, parity issues or ignored checks. All 374 pin-net
+assignments matched fresh XML. check_audio.py passed with nine negative controls.
+
+Firmware: headphones/check.sh link, ESP-IDF v5.5 (ESP32), 40 MHz XTAL
+IDF revision: 8c750b088c7cd857d079c0eeb495da199b359461
+Compiler: xtensa-esp32-elf-gcc 14.2.0; Zig 0.14.1 host cc, C11 -O2 -DNDEBUG.
+n20_hp.bin: 1,024,544 bytes, 33% app partition free. esptool 4.13.0 reported
+valid checksum and validation hash. Build-specific SHA256:
+5a98133d01e28e1c6dde640896e901f8e0dc45de657f23872de0d61bfcf27852
+Source review only. Build outputs stay outside this package. No flash or playback.
+
+The linked Xtensa code selects CLK_OUT1 source 6 on GPIO0. Startup and
+teardown call-order checks, emergency GPIO4 disconnect and linked symbol
+checks passed. The new host fixture rejects the original DAC sequence
+because it starts the clock before verifying R20/R21. New firmware passed
+44.1 -> 48 -> 44.1 kHz transitions and faults including dropped divider writes,
+reset during startup, missing clocks and attempted restart after a failed stop.
+
+Host tests at each sample rate: NACK, cancellation and simultaneous injection
+at 210 I/O points; 15 shutdown I/O failures. Stereo, queue age, fade, mic
+inhibit, command framing, stale capture and channel peak checks passed.
+
+Clock calculations, NOT measurements: host replay of v5.5 APLL target,
+coefficient and I2S divider math with 40 MHz XTAL. Both use integer /2,
+BCLK divider 3. Calculated raw Hz and [o_div, sdm0, sdm1, sdm2]:
+  44100: 16934398 [9,93,80,5]
+  48000: 18432006 [8,76,55,5]
+At every integer interval from 500 through 1500 us the modeled pad count
+passed. The tests also reject the old 256fs count, swapped rates, wrong
+source/divider, missing clock, and counts immediately outside the window.
+
+Still required: release TP5; scope GPIO0 and U5.28 at both rates with the
+programmer detached. Check startup, rate changes, duty, ringing, stop and
+independent resets. A codec-only reset can clear /2 before software detects it.
+Use dummy loads only. No bench, acoustic, privacy, charging or production sign-off.

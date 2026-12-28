@@ -1,0 +1,29 @@
+{
+  "direct_mm": 16.9702,
+  "fixture_branch_mm": 21.18,
+  "ground_below_mm": 12.256,
+  "ground_below_pct": 72.22,
+  "amp_enable_barrel_open_reachable_from_R37": {
+    "40.25,33.2": [
+      "R37.1",
+      "U8.5",
+      "U8.7"
+    ],
+    "41.0,33.95": [
+      "R37.1",
+      "U8.5",
+      "U8.7"
+    ],
+    "39.65,35.3": [
+      "R37.1",
+      "U8.5",
+      "U8.7"
+    ],
+    "34.65,36.3": [
+      "R37.1",
+      "U8.5",
+      "U8.7"
+    ]
+  },
+  "bench_tested": false
+}

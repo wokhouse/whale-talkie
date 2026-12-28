@@ -1,0 +1,4706 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/home/fungj/.hermes/cache/scratch/n20.g78A34lx/first/talk.kicad_sch</source>
+    <date>2026-12-28T00:51:25</date>
+    <tool>Eeschema 10.0.6+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>whale-talkie  /  Bluetooth PTT</title>
+        <company>round 58 mm   |   front assembly</company>
+        <rev>N20</rev>
+        <date/>
+        <source>talk.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>22u</value>
+      <footprint>Talk:C1206</footprint>
+      <fields>
+        <field name="JLCPCB">C5672</field>
+        <field name="Footprint">Talk:C1206</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C1" description=""/>
+      <property name="JLCPCB" value="C5672"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dcee33d6-8092-54d8-a2ed-0ffff75eaca4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100n</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C1591</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C2" description=""/>
+      <property name="JLCPCB" value="C1591"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7558f755-1bd8-5bfd-94f3-157f0cf2b353</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>1u</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C29936</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C3" description=""/>
+      <property name="JLCPCB" value="C29936"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe34b980-f609-5d4f-8822-e1575327cf7d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C1591</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C4" description=""/>
+      <property name="JLCPCB" value="C1591"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>877ce3bd-ca89-5b2a-8052-6b85c1a52989</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100n</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C1591</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C5" description=""/>
+      <property name="JLCPCB" value="C1591"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d57212c-1368-5344-acbc-4934cc8504ed</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>10u</value>
+      <footprint>Talk:C0805</footprint>
+      <fields>
+        <field name="JLCPCB">C15850</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C6" description=""/>
+      <property name="JLCPCB" value="C15850"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b440442-832a-57d2-9015-426c6fc3648c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>4u7</value>
+      <footprint>Talk:C0805</footprint>
+      <fields>
+        <field name="JLCPCB">C96454</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C7" description=""/>
+      <property name="JLCPCB" value="C96454"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>44b526df-164c-5bfd-8d2d-10daf68bcf47</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>4u7</value>
+      <footprint>Talk:C0805</footprint>
+      <fields>
+        <field name="JLCPCB">C96454</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C8" description=""/>
+      <property name="JLCPCB" value="C96454"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>54b0410e-b153-54fb-9d7c-d4e1e9b06010</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>4u7</value>
+      <footprint>Talk:C0805</footprint>
+      <fields>
+        <field name="JLCPCB">C96454</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C9" description=""/>
+      <property name="JLCPCB" value="C96454"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ec920420-f657-594d-80c8-060026c263fd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>10u</value>
+      <footprint>Talk:C0805</footprint>
+      <fields>
+        <field name="JLCPCB">C15850</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C10" description=""/>
+      <property name="JLCPCB" value="C15850"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c34d89d-f2db-56a6-ae9f-683a0214da53</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100n</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C1591</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C11" description=""/>
+      <property name="JLCPCB" value="C1591"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>191c2245-f61e-5bc6-841c-952f404d3944</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>100n</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C1591</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C12" description=""/>
+      <property name="JLCPCB" value="C1591"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ba54989f-2b09-58cb-b95f-da6a57a5ce65</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>4u7</value>
+      <footprint>Talk:C0805</footprint>
+      <fields>
+        <field name="JLCPCB">C96454</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C13" description=""/>
+      <property name="JLCPCB" value="C96454"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1ce10aad-f2a7-5bc1-8617-7926c7f1b908</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>4u7</value>
+      <footprint>Talk:C0805</footprint>
+      <fields>
+        <field name="JLCPCB">C96454</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C14" description=""/>
+      <property name="JLCPCB" value="C96454"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>361f5836-ee1c-59d2-8746-4613e4d345ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>100n</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C1591</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C15" description=""/>
+      <property name="JLCPCB" value="C1591"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af956490-1e09-5f94-a43d-63c125cd3486</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>2u2</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C86013</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C16" description=""/>
+      <property name="JLCPCB" value="C86013"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cce1086c-2015-556b-bc91-e0f70767ab76</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>2u2</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C86013</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C17" description=""/>
+      <property name="JLCPCB" value="C86013"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>971b3199-8b98-5181-9e15-2e783c78c50c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>2u2</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C86013</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C18" description=""/>
+      <property name="JLCPCB" value="C86013"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>da9583a9-c567-5191-95c0-60888e783e67</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>4u7</value>
+      <footprint>Talk:C0805</footprint>
+      <fields>
+        <field name="JLCPCB">C96454</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C19" description=""/>
+      <property name="JLCPCB" value="C96454"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2c91d654-6d40-5cdf-b54d-b5273ead919c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>4u7</value>
+      <footprint>Talk:C0805</footprint>
+      <fields>
+        <field name="JLCPCB">C96454</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C20" description=""/>
+      <property name="JLCPCB" value="C96454"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>36b33e26-6408-5229-9c1c-198be4da4296</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>100n</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C1591</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C21" description=""/>
+      <property name="JLCPCB" value="C1591"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>79dd4993-23ab-5b00-99bb-b787fa7e1be2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>100n</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C1591</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C22" description=""/>
+      <property name="JLCPCB" value="C1591"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f4ab2ca7-4e2a-5936-88fe-fef25a8359fa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C27">
+      <value>1u</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C29936</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C27" description=""/>
+      <property name="JLCPCB" value="C29936"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1123dc70-1a71-59a7-aa34-9ccba8f48914</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C28">
+      <value>4u7</value>
+      <footprint>Talk:C0805</footprint>
+      <fields>
+        <field name="JLCPCB">C96454</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C28" description=""/>
+      <property name="JLCPCB" value="C96454"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8ca2ae76-1c6a-514e-89cf-3d0877c51b3c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C30">
+      <value>100n</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C1591</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C30" description=""/>
+      <property name="JLCPCB" value="C1591"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1c528b45-f4ab-5aa8-a5dd-c6c957b75284</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C34">
+      <value>100n</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C1591</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C34" description=""/>
+      <property name="JLCPCB" value="C1591"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>818f6162-d870-521a-9dc3-99f47ed79a75</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C35">
+      <value>100n</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C1591</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C35" description=""/>
+      <property name="JLCPCB" value="C1591"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d6af2eb-11dc-5484-97d6-9380b1b0dd15</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C36">
+      <value>100n</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C1591</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C36" description=""/>
+      <property name="JLCPCB" value="C1591"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a60d4388-f46a-51f1-8818-c49d09ed5eba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C37">
+      <value>100n</value>
+      <footprint>Talk:C0603</footprint>
+      <fields>
+        <field name="JLCPCB">C1591</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_C37" description=""/>
+      <property name="JLCPCB" value="C1591"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6a24093f-89af-59dc-bd98-26c9bb89721b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>APTF1616LSEEZGKQBKC</value>
+      <footprint>Talk:APTF1616</footprint>
+      <fields>
+        <field name="JLCPCB">C3019103</field>
+        <field name="Footprint">Talk:APTF1616</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_D1" description=""/>
+      <property name="JLCPCB" value="C3019103"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d411c0d-a936-5a11-b933-cc75368c0703</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>TPD2E2U06DRLR</value>
+      <footprint>Talk:DRL5</footprint>
+      <fields>
+        <field name="JLCPCB">C1972959</field>
+        <field name="Footprint">Talk:DRL5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_D2" description=""/>
+      <property name="JLCPCB" value="C1972959"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d9e6311-1a54-56c0-9c09-40e67cc13028</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>TPD2E2U06DRLR</value>
+      <footprint>Talk:DRL5</footprint>
+      <fields>
+        <field name="JLCPCB">C1972959</field>
+        <field name="Footprint">Talk:DRL5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_D3" description=""/>
+      <property name="JLCPCB" value="C1972959"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>041f7667-f130-515d-85d7-4958f8aa9dae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>PESD5V0S1BA,115</value>
+      <footprint>Talk:ESD323</footprint>
+      <fields>
+        <field name="JLCPCB">C19224</field>
+        <field name="Footprint">Talk:ESD323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_D4" description=""/>
+      <property name="JLCPCB" value="C19224"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a875660d-54a9-5bbf-a7ae-4842933c0223</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>PESD5V0S1BA,115</value>
+      <footprint>Talk:ESD323</footprint>
+      <fields>
+        <field name="JLCPCB">C19224</field>
+        <field name="Footprint">Talk:ESD323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_D5" description=""/>
+      <property name="JLCPCB" value="C19224"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>09cd8c4d-d498-5081-84d6-42c17be53ace</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>PESD5V0S1BA,115</value>
+      <footprint>Talk:ESD323</footprint>
+      <fields>
+        <field name="JLCPCB">C19224</field>
+        <field name="Footprint">Talk:ESD323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_D6" description=""/>
+      <property name="JLCPCB" value="C19224"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c0480eff-9c12-545b-8d02-5155adc78b66</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D7">
+      <value>E6C0603SEAC1UDA</value>
+      <footprint>Talk:Orange</footprint>
+      <fields>
+        <field name="JLCPCB">C375450</field>
+        <field name="Footprint">Talk:Orange</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_D7" description=""/>
+      <property name="JLCPCB" value="C375450"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c8483a80-2878-55b3-87bc-ba339732173d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>USB4135-GF-A</value>
+      <footprint>Talk:GCT_USB4135</footprint>
+      <fields>
+        <field name="JLCPCB">C5438410</field>
+        <field name="Footprint">Talk:GCT_USB4135</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_J1" description=""/>
+      <property name="JLCPCB" value="C5438410"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>65bb1b09-8321-58f7-a586-12e119f2dce5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>XY-S2B-PH-SM4-TB</value>
+      <footprint>Talk:XY_PH2</footprint>
+      <fields>
+        <field name="JLCPCB">C54582899</field>
+        <field name="Footprint">Talk:XY_PH2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_J2" description=""/>
+      <property name="JLCPCB" value="C54582899"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ba79127-e588-508e-8e49-081eb53b2ec3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>PJ-342B-TX-SMT</value>
+      <footprint>Talk:PJ342B</footprint>
+      <fields>
+        <field name="JLCPCB">C388632</field>
+        <field name="Footprint">Talk:PJ342B</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_J3" description=""/>
+      <property name="JLCPCB" value="C388632"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>16968860-ed37-512a-b7bd-6e1497d70936</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MK1">
+      <value>MSM261DHT006</value>
+      <footprint>Talk:MSM261DHT006</footprint>
+      <fields>
+        <field name="JLCPCB">C51928215</field>
+        <field name="Footprint">Talk:MSM261DHT006</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_MK1" description=""/>
+      <property name="JLCPCB" value="C51928215"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>38018583-6a97-519e-903d-84a7bb984707</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MK2">
+      <value>MSM261DHT006</value>
+      <footprint>Talk:MSM261DHT006</footprint>
+      <fields>
+        <field name="JLCPCB">C51928215</field>
+        <field name="Footprint">Talk:MSM261DHT006</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_MK2" description=""/>
+      <property name="JLCPCB" value="C51928215"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa92bbd4-c6d1-5533-abf4-508bcef238e7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>2N7002BKS,115</value>
+      <footprint>Talk:SC88</footprint>
+      <fields>
+        <field name="JLCPCB">C68181</field>
+        <field name="Footprint">Talk:SC88</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_Q1" description=""/>
+      <property name="JLCPCB" value="C68181"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41b4d202-3b52-5240-ae9f-38e58ee4b2a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q3">
+      <value>ALS-PT19-315C/L177/TR8</value>
+      <footprint>Talk:Optical</footprint>
+      <fields>
+        <field name="JLCPCB">C146233</field>
+        <field name="Footprint">Talk:Optical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_Q3" description=""/>
+      <property name="JLCPCB" value="C146233"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>37dca8be-e625-59b6-b6a4-5f34b6c4839e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C98220</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R1" description=""/>
+      <property name="JLCPCB" value="C98220"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6f5ea7a8-77f0-5216-b37a-a6a6a1df0d2b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C98220</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R2" description=""/>
+      <property name="JLCPCB" value="C98220"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9ca1dcff-6b33-5d66-a93d-ce3d1ee80cb1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>47K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C105579</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R3" description=""/>
+      <property name="JLCPCB" value="C105579"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ce5624cd-5764-5153-9c9e-5ddacb1c3608</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>47K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C105579</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R4" description=""/>
+      <property name="JLCPCB" value="C105579"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dfdec55a-4845-5d01-8866-771da1c7f83a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>47K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C105579</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R5" description=""/>
+      <property name="JLCPCB" value="C105579"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e2c80fe7-c772-538b-8995-93291bc589b0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C98220</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R6" description=""/>
+      <property name="JLCPCB" value="C98220"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77347d4e-0add-5e6b-964c-6ac68518ebcb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>33R</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C108661</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R7" description=""/>
+      <property name="JLCPCB" value="C108661"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>274c6f48-ac0f-5280-8cfa-c5ffd93f97b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>2K2</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C114662</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R8" description=""/>
+      <property name="JLCPCB" value="C114662"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d49a27c-b27a-56d2-abb6-bb4c6065ce67</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>1K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C22548</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R9" description=""/>
+      <property name="JLCPCB" value="C22548"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c3a29bb5-6f8f-59a2-bc6c-838bb97812dc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>2K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C105576</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R14" description=""/>
+      <property name="JLCPCB" value="C105576"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6c3d6e34-e094-58db-9309-72fb27e5382c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>18K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C114610</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R15" description=""/>
+      <property name="JLCPCB" value="C114610"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c6c9c2e3-96f7-5393-a6d0-a7f2fa85e035</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>10K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C98220</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R16" description=""/>
+      <property name="JLCPCB" value="C98220"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7076875-8d2d-55bf-ba7a-e023068086d5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>0R</value>
+      <footprint>Talk:Link0603</footprint>
+      <fields>
+        <field name="JLCPCB"/>
+        <field name="Footprint">Talk:Link0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R17" description=""/>
+      <property name="JLCPCB" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>082e9fa2-ec6f-5e67-a29c-501a40302aea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>1K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C22548</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R21" description=""/>
+      <property name="JLCPCB" value="C22548"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>593d5246-419f-56c3-afb4-e2053a8aec5a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>47K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C105579</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R22" description=""/>
+      <property name="JLCPCB" value="C105579"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>24aea7e0-73f8-5fb9-9c6e-3c1c4999e095</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>2K2</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C114662</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R23" description=""/>
+      <property name="JLCPCB" value="C114662"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a3fb0e0c-a783-5044-9c0d-0a3e763136d0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>1K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C22548</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R24" description=""/>
+      <property name="JLCPCB" value="C22548"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d0b7631a-5d49-5281-bde3-15b0def89bdd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R30">
+      <value>12K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C114659</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R30" description=""/>
+      <property name="JLCPCB" value="C114659"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>254f86b4-5cb9-5112-9492-f9721cb32548</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>12K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C114659</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R31" description=""/>
+      <property name="JLCPCB" value="C114659"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4bd96e09-b080-572d-8b01-1a75265f2e0f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R32">
+      <value>10K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C98220</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R32" description=""/>
+      <property name="JLCPCB" value="C98220"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b7f85139-b632-53f6-ac0c-5d2519fd7ba1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R33">
+      <value>11K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C137801</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R33" description=""/>
+      <property name="JLCPCB" value="C137801"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>37480ff5-4280-56d6-baf9-4837d5b77307</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R34">
+      <value>10K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C98220</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R34" description=""/>
+      <property name="JLCPCB" value="C98220"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1a6a96aa-2c1d-5694-8c5e-467e3ccd86b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R35">
+      <value>10K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C98220</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R35" description=""/>
+      <property name="JLCPCB" value="C98220"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6544faa9-7070-5163-b420-4bd0cd94f472</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R36">
+      <value>10K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C98220</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R36" description=""/>
+      <property name="JLCPCB" value="C98220"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c7465c8-a7a0-52c1-ab73-9084c9e68801</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R37">
+      <value>10K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C98220</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R37" description=""/>
+      <property name="JLCPCB" value="C98220"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f33fc38d-fa9a-53cd-aaf7-b9dce5cb9c6e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R38">
+      <value>330R</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C23138</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R38" description=""/>
+      <property name="JLCPCB" value="C23138"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42b5d767-7748-56d6-8363-5fb25474883f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R39">
+      <value>10K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C98220</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R39" description=""/>
+      <property name="JLCPCB" value="C98220"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>493865ab-edec-57db-8a60-0e40a9dde88a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R40">
+      <value>47K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C105579</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R40" description=""/>
+      <property name="JLCPCB" value="C105579"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e3fbba1e-52f2-5b53-a022-095baa8b929d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R41">
+      <value>47K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C105579</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R41" description=""/>
+      <property name="JLCPCB" value="C105579"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>685e2e05-e546-53ac-8eb4-f3e6c453a15d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R42">
+      <value>10K</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C98220</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R42" description=""/>
+      <property name="JLCPCB" value="C98220"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>644d0563-4ad5-5402-aec9-83fca88286f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R43">
+      <value>20R</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C125758</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R43" description=""/>
+      <property name="JLCPCB" value="C125758"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8f405428-487f-5d9e-b4d7-e5c1ca189285</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R44">
+      <value>20R</value>
+      <footprint>Talk:R0603</footprint>
+      <fields>
+        <field name="JLCPCB">C125758</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_R44" description=""/>
+      <property name="JLCPCB" value="C125758"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b4e6bb1b-ff58-5b51-9bfb-da102b80c8e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RN1">
+      <value>2x470R</value>
+      <footprint>Talk:Array2D02</footprint>
+      <fields>
+        <field name="JLCPCB">C425354</field>
+        <field name="Footprint">Talk:Array2D02</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_RN1" description=""/>
+      <property name="JLCPCB" value="C425354"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dc6786f3-28b3-53f4-97c3-476e1334b336</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RN2">
+      <value>4x5K1</value>
+      <footprint>Talk:Array4D02</footprint>
+      <fields>
+        <field name="JLCPCB">C425290</field>
+        <field name="Footprint">Talk:Array4D02</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_RN2" description=""/>
+      <property name="JLCPCB" value="C425290"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55b0737d-0a04-59a4-a888-a71cb29a95e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RN3">
+      <value>4x2K2</value>
+      <footprint>Talk:Array4D03</footprint>
+      <fields>
+        <field name="JLCPCB">C414564</field>
+        <field name="Footprint">Talk:Array4D03</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_RN3" description=""/>
+      <property name="JLCPCB" value="C414564"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a863b368-9918-55ac-96ee-db979d73ab98</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RT1">
+      <value>NTCLE413E2103F404A</value>
+      <footprint>Talk:Leads</footprint>
+      <fields>
+        <field name="JLCPCB">C17215901</field>
+        <field name="Footprint">Talk:Leads</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_RT1" description=""/>
+      <property name="JLCPCB" value="C17215901"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d1e1262b-d60f-575c-925f-04c09a58f2c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>B3FS-1010P</value>
+      <footprint>Talk:Thumb</footprint>
+      <fields>
+        <field name="JLCPCB">C231324</field>
+        <field name="Footprint">Talk:Thumb</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_SW1" description=""/>
+      <property name="JLCPCB" value="C231324"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>952bceb9-973b-5b7e-82b0-8573aa7729a9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>JS102011SAQN</value>
+      <footprint>Talk:Slide</footprint>
+      <fields>
+        <field name="JLCPCB">C221660</field>
+        <field name="Footprint">Talk:Slide</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_SW2" description=""/>
+      <property name="JLCPCB" value="C221660"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eca5e882-0cb0-566f-beee-aee301244b7c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>TX0</value>
+      <footprint>Talk:Probe</footprint>
+      <fields>
+        <field name="JLCPCB"/>
+        <field name="Footprint">Talk:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_TP1" description=""/>
+      <property name="JLCPCB" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a357f968-0701-57dd-bfa2-2f85eb4c977b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>RX0</value>
+      <footprint>Talk:Probe</footprint>
+      <fields>
+        <field name="JLCPCB"/>
+        <field name="Footprint">Talk:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_TP2" description=""/>
+      <property name="JLCPCB" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>924db958-7511-58f1-adfc-9732621f010f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>GND</value>
+      <footprint>Talk:Probe</footprint>
+      <fields>
+        <field name="JLCPCB"/>
+        <field name="Footprint">Talk:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_TP3" description=""/>
+      <property name="JLCPCB" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>536d155e-3bdf-5060-b3f9-dd2a67f1e71a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>V33</value>
+      <footprint>Talk:Probe</footprint>
+      <fields>
+        <field name="JLCPCB"/>
+        <field name="Footprint">Talk:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_TP4" description=""/>
+      <property name="JLCPCB" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5fde3227-0733-5d5f-aacc-0ebc437c7e1d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>BOOT</value>
+      <footprint>Talk:Probe</footprint>
+      <fields>
+        <field name="JLCPCB"/>
+        <field name="Footprint">Talk:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_TP5" description=""/>
+      <property name="JLCPCB" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>26e2a036-479b-5179-8c50-6d3b4aba5c0e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>EN</value>
+      <footprint>Talk:Probe</footprint>
+      <fields>
+        <field name="JLCPCB"/>
+        <field name="Footprint">Talk:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_TP6" description=""/>
+      <property name="JLCPCB" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a78fcfe4-eb38-5fd7-bed6-6a4ef5bc0529</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>UPDI</value>
+      <footprint>Talk:Probe</footprint>
+      <fields>
+        <field name="JLCPCB"/>
+        <field name="Footprint">Talk:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_TP7" description=""/>
+      <property name="JLCPCB" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bb093fa6-479f-5b9b-a978-a4013d441de1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>ESP32-MINI-1-N4</value>
+      <footprint>Talk:MINI1</footprint>
+      <fields>
+        <field name="JLCPCB">C2980305</field>
+        <field name="Footprint">Talk:MINI1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_U1" description=""/>
+      <property name="JLCPCB" value="C2980305"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bc425742-85c9-5298-8e5a-896665d12c82</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="55"/>
+            <pin num="54"/>
+            <pin num="53"/>
+            <pin num="52"/>
+            <pin num="51"/>
+            <pin num="50"/>
+            <pin num="49"/>
+            <pin num="48"/>
+            <pin num="47"/>
+            <pin num="46"/>
+            <pin num="45"/>
+            <pin num="44"/>
+            <pin num="43"/>
+            <pin num="42"/>
+            <pin num="41"/>
+            <pin num="40"/>
+            <pin num="39"/>
+            <pin num="38"/>
+            <pin num="37"/>
+            <pin num="36"/>
+            <pin num="35"/>
+            <pin num="34"/>
+            <pin num="33"/>
+            <pin num="32"/>
+            <pin num="31"/>
+            <pin num="30"/>
+            <pin num="29"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>BQ25185DLHR</value>
+      <footprint>Talk:DLH10</footprint>
+      <fields>
+        <field name="JLCPCB">C19725033</field>
+        <field name="Footprint">Talk:DLH10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_U2" description=""/>
+      <property name="JLCPCB" value="C19725033"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a28552ce-6f4f-5d67-b65c-50d89ee21faa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="11"/>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>AP2112K-3.3TRG1</value>
+      <footprint>Talk:SOT25</footprint>
+      <fields>
+        <field name="JLCPCB">C51118</field>
+        <field name="Footprint">Talk:SOT25</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_U3" description=""/>
+      <property name="JLCPCB" value="C51118"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7efbd1d1-cdc7-5e12-8230-b5145bcc7b3c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>74LVC2G125DP,125</value>
+      <footprint>Talk:SOT505</footprint>
+      <fields>
+        <field name="JLCPCB">C513290</field>
+        <field name="Footprint">Talk:SOT505</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_U4" description=""/>
+      <property name="JLCPCB" value="C513290"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8ee55cff-1850-547d-b190-91b012b0292b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>WM8904CGEFL/RV</value>
+      <footprint>Talk:FL32</footprint>
+      <fields>
+        <field name="JLCPCB">C323845</field>
+        <field name="Footprint">Talk:FL32</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_U5" description=""/>
+      <property name="JLCPCB" value="C323845"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bd687046-cb7a-5cc4-99fe-0b6c48a39ab0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="33"/>
+            <pin num="32"/>
+            <pin num="31"/>
+            <pin num="30"/>
+            <pin num="29"/>
+            <pin num="28"/>
+            <pin num="27"/>
+            <pin num="26"/>
+            <pin num="25"/>
+            <pin num="24"/>
+            <pin num="23"/>
+            <pin num="22"/>
+            <pin num="21"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>AP2112K-1.8TRG1</value>
+      <footprint>Talk:SOT25</footprint>
+      <fields>
+        <field name="JLCPCB">C176944</field>
+        <field name="Footprint">Talk:SOT25</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_U6" description=""/>
+      <property name="JLCPCB" value="C176944"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a0ffdd85-18da-520d-bd9e-17e0c7ef763e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>TLV7012DDFR</value>
+      <footprint>Talk:DDF8</footprint>
+      <fields>
+        <field name="JLCPCB">C2871502</field>
+        <field name="Footprint">Talk:DDF8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_U7" description=""/>
+      <property name="JLCPCB" value="C2871502"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4c580fcc-224d-5ff4-9f59-021e757df003</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U8">
+      <value>TS5A22362DRCR</value>
+      <footprint>Talk:DRC0010J</footprint>
+      <fields>
+        <field name="JLCPCB">C2673211</field>
+        <field name="Footprint">Talk:DRC0010J</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_U8" description=""/>
+      <property name="JLCPCB" value="C2673211"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e1d8cf86-2d11-59db-81c7-d4017fe8bb37</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="11"/>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U9">
+      <value>ATTINY202-SSNR</value>
+      <footprint>Talk:SOIC8</footprint>
+      <fields>
+        <field name="JLCPCB">C2052951</field>
+        <field name="Footprint">Talk:SOIC8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_U9" description=""/>
+      <property name="JLCPCB" value="C2052951"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a0e947c4-742e-5fce-b487-5263618f257b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U10">
+      <value>SN74LVC1G98DCKR</value>
+      <footprint>Talk:DCK6</footprint>
+      <fields>
+        <field name="JLCPCB">C485081</field>
+        <field name="Footprint">Talk:DCK6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Talk" part="S_U10" description=""/>
+      <property name="JLCPCB" value="C485081"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="talk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d67b6b9-db59-5d18-abc0-06b0a6b892fc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Talk" part="S_C1">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">22u</field>
+        <field name="Footprint">Talk:C1206</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C5672</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C10">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10u</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C15850</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C11">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1591</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C12">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1591</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C13">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">4u7</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C96454</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C14">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">4u7</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C96454</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C15">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1591</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C16">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">2u2</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C86013</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C17">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">2u2</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C86013</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C18">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">2u2</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C86013</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C19">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">4u7</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C96454</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C2">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1591</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C20">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">4u7</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C96454</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C21">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1591</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C22">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1591</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C27">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1u</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C29936</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C28">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">4u7</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C96454</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C3">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1u</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C29936</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C30">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1591</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C34">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1591</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C35">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1591</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C36">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1591</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C37">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1591</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C4">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1591</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C5">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Talk:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1591</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C6">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10u</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C15850</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C7">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">4u7</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C96454</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C8">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">4u7</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C96454</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_C9">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">4u7</field>
+        <field name="Footprint">Talk:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C96454</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_D1">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">APTF1616LSEEZGKQBKC</field>
+        <field name="Footprint">Talk:APTF1616</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C3019103</field>
+      </fields>
+      <pins>
+        <pin num="1" name="CA" type="passive"/>
+        <pin num="2" name="RED" type="passive"/>
+        <pin num="3" name="GREEN" type="passive"/>
+        <pin num="4" name="BLUE" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_D2">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">TPD2E2U06DRLR</field>
+        <field name="Footprint">Talk:DRL5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1972959</field>
+      </fields>
+      <pins>
+        <pin num="1" name="NC1" type="passive"/>
+        <pin num="2" name="NC2" type="passive"/>
+        <pin num="3" name="IO1" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="IO2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_D3">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">TPD2E2U06DRLR</field>
+        <field name="Footprint">Talk:DRL5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C1972959</field>
+      </fields>
+      <pins>
+        <pin num="1" name="NC1" type="passive"/>
+        <pin num="2" name="NC2" type="passive"/>
+        <pin num="3" name="IO1" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="IO2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_D4">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">PESD5V0S1BA,115</field>
+        <field name="Footprint">Talk:ESD323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C19224</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IO" type="passive"/>
+        <pin num="2" name="RET" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_D5">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">PESD5V0S1BA,115</field>
+        <field name="Footprint">Talk:ESD323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C19224</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IO" type="passive"/>
+        <pin num="2" name="RET" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_D6">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">PESD5V0S1BA,115</field>
+        <field name="Footprint">Talk:ESD323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C19224</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IO" type="passive"/>
+        <pin num="2" name="RET" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_D7">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">E6C0603SEAC1UDA</field>
+        <field name="Footprint">Talk:Orange</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C375450</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="K" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB4135-GF-A</field>
+        <field name="Footprint">Talk:GCT_USB4135</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C5438410</field>
+      </fields>
+      <pins>
+        <pin num="1" name="B12" type="passive"/>
+        <pin num="2" name="B9" type="power_out"/>
+        <pin num="3" name="A5" type="passive"/>
+        <pin num="4" name="B5" type="passive"/>
+        <pin num="5" name="A9" type="passive"/>
+        <pin num="6" name="A12" type="passive"/>
+        <pin num="7" name="SH1" type="passive"/>
+        <pin num="8" name="SH2" type="passive"/>
+        <pin num="9" name="SH3" type="passive"/>
+        <pin num="10" name="SH4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_J2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">XY-S2B-PH-SM4-TB</field>
+        <field name="Footprint">Talk:XY_PH2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C54582899</field>
+      </fields>
+      <pins>
+        <pin num="1" name="NEG" type="power_out"/>
+        <pin num="2" name="POS" type="power_out"/>
+        <pin num="3" name="MP1" type="passive"/>
+        <pin num="4" name="MP2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_J3">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">PJ-342B-TX-SMT</field>
+        <field name="Footprint">Talk:PJ342B</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C388632</field>
+      </fields>
+      <pins>
+        <pin num="2" name="RET2" type="passive"/>
+        <pin num="3" name="TIP" type="passive"/>
+        <pin num="4" name="TIP_NC" type="passive"/>
+        <pin num="5" name="RET5" type="passive"/>
+        <pin num="6" name="RING1" type="passive"/>
+        <pin num="7" name="R1_NC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_MK1">
+      <fields>
+        <field name="Reference">MK</field>
+        <field name="Value">MSM261DHT006</field>
+        <field name="Footprint">Talk:MSM261DHT006</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C51928215</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="LR" type="power_in"/>
+        <pin num="3" name="CLOCK" type="input"/>
+        <pin num="4" name="DATA" type="tri_state"/>
+        <pin num="5" name="GND5" type="power_in"/>
+        <pin num="6" name="GND6" type="power_in"/>
+        <pin num="7" name="GND7" type="power_in"/>
+        <pin num="8" name="GND8" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_MK2">
+      <fields>
+        <field name="Reference">MK</field>
+        <field name="Value">MSM261DHT006</field>
+        <field name="Footprint">Talk:MSM261DHT006</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C51928215</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="LR" type="power_in"/>
+        <pin num="3" name="CLOCK" type="input"/>
+        <pin num="4" name="DATA" type="tri_state"/>
+        <pin num="5" name="GND5" type="power_in"/>
+        <pin num="6" name="GND6" type="power_in"/>
+        <pin num="7" name="GND7" type="power_in"/>
+        <pin num="8" name="GND8" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_Q1">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">2N7002BKS,115</field>
+        <field name="Footprint">Talk:SC88</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C68181</field>
+      </fields>
+      <pins>
+        <pin num="1" name="S1" type="passive"/>
+        <pin num="2" name="G1" type="passive"/>
+        <pin num="3" name="D2" type="passive"/>
+        <pin num="4" name="S2" type="passive"/>
+        <pin num="5" name="G2" type="passive"/>
+        <pin num="6" name="D1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_Q3">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">ALS-PT19-315C/L177/TR8</field>
+        <field name="Footprint">Talk:Optical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C146233</field>
+      </fields>
+      <pins>
+        <pin num="1" name="C" type="passive"/>
+        <pin num="2" name="E" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R1">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C98220</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R14">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">2K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C105576</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R15">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">18K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C114610</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R16">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C98220</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R17">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">0R</field>
+        <field name="Footprint">Talk:Link0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R2">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C98220</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R21">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C22548</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R22">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C105579</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R23">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">2K2</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C114662</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R24">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C22548</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R3">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C105579</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R30">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">12K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C114659</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R31">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">12K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C114659</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R32">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C98220</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R33">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">11K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C137801</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R34">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C98220</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R35">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C98220</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R36">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C98220</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R37">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C98220</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R38">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">330R</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C23138</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R39">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C98220</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R4">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C105579</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R40">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C105579</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R41">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C105579</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R42">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C98220</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R43">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">20R</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C125758</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R44">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">20R</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C125758</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R5">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C105579</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R6">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C98220</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R7">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">33R</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C108661</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R8">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">2K2</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C114662</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_R9">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1K</field>
+        <field name="Footprint">Talk:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C22548</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_RN1">
+      <fields>
+        <field name="Reference">RN</field>
+        <field name="Value">2x470R</field>
+        <field name="Footprint">Talk:Array2D02</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C425354</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G1" type="passive"/>
+        <pin num="2" name="B1" type="passive"/>
+        <pin num="3" name="B2" type="passive"/>
+        <pin num="4" name="G2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_RN2">
+      <fields>
+        <field name="Reference">RN</field>
+        <field name="Value">4x5K1</field>
+        <field name="Footprint">Talk:Array4D02</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C425290</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="B1" type="passive"/>
+        <pin num="3" name="C1" type="passive"/>
+        <pin num="4" name="D1" type="passive"/>
+        <pin num="5" name="D2" type="passive"/>
+        <pin num="6" name="C2" type="passive"/>
+        <pin num="7" name="B2" type="passive"/>
+        <pin num="8" name="A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_RN3">
+      <fields>
+        <field name="Reference">RN</field>
+        <field name="Value">4x2K2</field>
+        <field name="Footprint">Talk:Array4D03</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C414564</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="B1" type="passive"/>
+        <pin num="3" name="C1" type="passive"/>
+        <pin num="4" name="D1" type="passive"/>
+        <pin num="5" name="D2" type="passive"/>
+        <pin num="6" name="C2" type="passive"/>
+        <pin num="7" name="B2" type="passive"/>
+        <pin num="8" name="A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_RT1">
+      <fields>
+        <field name="Reference">RT</field>
+        <field name="Value">NTCLE413E2103F404A</field>
+        <field name="Footprint">Talk:Leads</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C17215901</field>
+      </fields>
+      <pins>
+        <pin num="1" name="NTC" type="passive"/>
+        <pin num="2" name="RET" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_SW1">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">B3FS-1010P</field>
+        <field name="Footprint">Talk:Thumb</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C231324</field>
+      </fields>
+      <pins>
+        <pin num="1" name="NO_1" type="passive"/>
+        <pin num="2" name="NO_2" type="passive"/>
+        <pin num="3" name="NO_3" type="passive"/>
+        <pin num="4" name="NO_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_SW2">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">JS102011SAQN</field>
+        <field name="Footprint">Talk:Slide</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C221660</field>
+      </fields>
+      <pins>
+        <pin num="1" name="THROW1" type="passive"/>
+        <pin num="2" name="WIPER" type="passive"/>
+        <pin num="3" name="THROW3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_TP1">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TX0</field>
+        <field name="Footprint">Talk:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_TP2">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">RX0</field>
+        <field name="Footprint">Talk:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_TP3">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">GND</field>
+        <field name="Footprint">Talk:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_TP4">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">V33</field>
+        <field name="Footprint">Talk:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_TP5">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">BOOT</field>
+        <field name="Footprint">Talk:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_TP6">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">EN</field>
+        <field name="Footprint">Talk:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_TP7">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">UPDI</field>
+        <field name="Footprint">Talk:Probe</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_U1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESP32-MINI-1-N4</field>
+        <field name="Footprint">Talk:MINI1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C2980305</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="V33" type="power_in"/>
+        <pin num="4" name="I36" type="input"/>
+        <pin num="5" name="I37" type="passive"/>
+        <pin num="6" name="I38" type="passive"/>
+        <pin num="7" name="I39" type="passive"/>
+        <pin num="8" name="EN" type="input"/>
+        <pin num="9" name="I34" type="input"/>
+        <pin num="10" name="I35" type="input"/>
+        <pin num="11" name="IO32" type="output"/>
+        <pin num="12" name="IO33" type="passive"/>
+        <pin num="13" name="IO25" type="output"/>
+        <pin num="14" name="IO26" type="output"/>
+        <pin num="15" name="IO27" type="output"/>
+        <pin num="16" name="IO14" type="bidirectional"/>
+        <pin num="17" name="IO12" type="passive"/>
+        <pin num="18" name="IO13" type="bidirectional"/>
+        <pin num="19" name="IO15" type="passive"/>
+        <pin num="20" name="IO2" type="passive"/>
+        <pin num="21" name="IO0" type="output"/>
+        <pin num="22" name="IO4" type="output"/>
+        <pin num="23" name="NC23" type="passive"/>
+        <pin num="24" name="NC24" type="passive"/>
+        <pin num="25" name="IO9" type="passive"/>
+        <pin num="26" name="IO10" type="passive"/>
+        <pin num="27" name="GND" type="power_in"/>
+        <pin num="28" name="NC28" type="passive"/>
+        <pin num="29" name="IO5" type="passive"/>
+        <pin num="30" name="IO18" type="output"/>
+        <pin num="31" name="IO23" type="output"/>
+        <pin num="32" name="IO19" type="output"/>
+        <pin num="33" name="IO22" type="passive"/>
+        <pin num="34" name="IO21" type="output"/>
+        <pin num="35" name="RXD0" type="input"/>
+        <pin num="36" name="TXD0" type="output"/>
+        <pin num="37" name="NC37" type="passive"/>
+        <pin num="38" name="GND" type="power_in"/>
+        <pin num="39" name="GND" type="power_in"/>
+        <pin num="40" name="GND" type="power_in"/>
+        <pin num="41" name="GND" type="power_in"/>
+        <pin num="42" name="GND" type="power_in"/>
+        <pin num="43" name="GND" type="power_in"/>
+        <pin num="44" name="GND" type="power_in"/>
+        <pin num="45" name="GND" type="power_in"/>
+        <pin num="46" name="GND" type="power_in"/>
+        <pin num="47" name="GND" type="power_in"/>
+        <pin num="48" name="GND" type="power_in"/>
+        <pin num="49" name="GND" type="power_in"/>
+        <pin num="50" name="GND" type="power_in"/>
+        <pin num="51" name="GND" type="power_in"/>
+        <pin num="52" name="GND" type="power_in"/>
+        <pin num="53" name="GND" type="power_in"/>
+        <pin num="54" name="GND" type="power_in"/>
+        <pin num="55" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_U10">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G98DCKR</field>
+        <field name="Footprint">Talk:DCK6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C485081</field>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="A" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+        <pin num="6" name="C" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_U2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BQ25185DLHR</field>
+        <field name="Footprint">Talk:DLH10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C19725033</field>
+      </fields>
+      <pins>
+        <pin num="1" name="SYS" type="power_out"/>
+        <pin num="2" name="BAT" type="power_in"/>
+        <pin num="3" name="STAT2" type="passive"/>
+        <pin num="4" name="CE_N" type="input"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="TS" type="passive"/>
+        <pin num="7" name="ILIM" type="passive"/>
+        <pin num="8" name="ISET" type="passive"/>
+        <pin num="9" name="STAT1" type="passive"/>
+        <pin num="10" name="IN" type="power_in"/>
+        <pin num="11" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_U3">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AP2112K-3.3TRG1</field>
+        <field name="Footprint">Talk:SOT25</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C51118</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_U4">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74LVC2G125DP,125</field>
+        <field name="Footprint">Talk:SOT505</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C513290</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OE1_N" type="input"/>
+        <pin num="2" name="A1" type="input"/>
+        <pin num="3" name="Y2" type="tri_state"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="A2" type="input"/>
+        <pin num="6" name="Y1" type="tri_state"/>
+        <pin num="7" name="OE2_N" type="input"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_U5">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">WM8904CGEFL/RV</field>
+        <field name="Footprint">Talk:FL32</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C323845</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GPIO1" type="passive"/>
+        <pin num="2" name="SCLK" type="bidirectional"/>
+        <pin num="3" name="SDA" type="bidirectional"/>
+        <pin num="4" name="DBVDD" type="power_in"/>
+        <pin num="5" name="DGND" type="power_in"/>
+        <pin num="6" name="DCVDD" type="power_in"/>
+        <pin num="7" name="CPVDD" type="power_in"/>
+        <pin num="8" name="CPCA" type="passive"/>
+        <pin num="9" name="CPGND" type="power_in"/>
+        <pin num="10" name="CPCB" type="passive"/>
+        <pin num="11" name="CPVOUTP" type="output"/>
+        <pin num="12" name="CPVOUTN" type="output"/>
+        <pin num="13" name="HPOUTL" type="output"/>
+        <pin num="14" name="HPOUTFB" type="power_in"/>
+        <pin num="15" name="HPOUTR" type="output"/>
+        <pin num="16" name="LINEOUTL" type="passive"/>
+        <pin num="17" name="LINEOUTFB" type="power_in"/>
+        <pin num="18" name="LINEOUTR" type="passive"/>
+        <pin num="19" name="MICVDD" type="power_in"/>
+        <pin num="20" name="MICBIAS" type="output"/>
+        <pin num="21" name="VMIDC" type="output"/>
+        <pin num="22" name="AGND" type="power_in"/>
+        <pin num="23" name="AVDD" type="power_in"/>
+        <pin num="24" name="IN2R" type="passive"/>
+        <pin num="25" name="IN1R" type="passive"/>
+        <pin num="26" name="IN2L" type="passive"/>
+        <pin num="27" name="IN1L" type="passive"/>
+        <pin num="28" name="MCLK" type="input"/>
+        <pin num="29" name="BCLK" type="input"/>
+        <pin num="30" name="LRCLK" type="input"/>
+        <pin num="31" name="ADCDAT" type="passive"/>
+        <pin num="32" name="DACDAT" type="input"/>
+        <pin num="33" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_U6">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AP2112K-1.8TRG1</field>
+        <field name="Footprint">Talk:SOT25</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C176944</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="power_in"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_U7">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV7012DDFR</field>
+        <field name="Footprint">Talk:DDF8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C2871502</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OUTA" type="output"/>
+        <pin num="2" name="INA_N" type="input"/>
+        <pin num="3" name="INA_P" type="input"/>
+        <pin num="4" name="VEE" type="power_in"/>
+        <pin num="5" name="INB_P" type="input"/>
+        <pin num="6" name="INB_N" type="input"/>
+        <pin num="7" name="OUTB" type="output"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_U8">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TS5A22362DRCR</field>
+        <field name="Footprint">Talk:DRC0010J</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C2673211</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VCC" type="power_in"/>
+        <pin num="2" name="NO1" type="passive"/>
+        <pin num="3" name="COM1" type="passive"/>
+        <pin num="4" name="NC1" type="power_in"/>
+        <pin num="5" name="IN1" type="input"/>
+        <pin num="6" name="GND" type="power_in"/>
+        <pin num="7" name="IN2" type="input"/>
+        <pin num="8" name="NC2" type="power_in"/>
+        <pin num="9" name="COM2" type="passive"/>
+        <pin num="10" name="NO2" type="passive"/>
+        <pin num="11" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Talk" part="S_U9">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ATTINY202-SSNR</field>
+        <field name="Footprint">Talk:SOIC8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="JLCPCB">C2052951</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="PA6" type="output"/>
+        <pin num="3" name="PA7" type="output"/>
+        <pin num="4" name="PA1" type="input"/>
+        <pin num="5" name="PA2" type="input"/>
+        <pin num="6" name="PA0" type="bidirectional"/>
+        <pin num="7" name="PA3" type="input"/>
+        <pin num="8" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries/>
+  <nets>
+    <net code="1" name="AMP_EN" class="Default">
+      <node ref="R37" pin="1" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="IO4_22" pintype="output"/>
+      <node ref="U8" pin="5" pinfunction="IN1_5" pintype="input"/>
+      <node ref="U8" pin="7" pinfunction="IN2_7" pintype="input"/>
+    </net>
+    <net code="2" name="AUDIO_DIN" class="Default">
+      <node ref="U1" pin="13" pinfunction="IO25_13" pintype="output"/>
+      <node ref="U5" pin="32" pinfunction="DACDAT_32" pintype="input"/>
+    </net>
+    <net code="3" name="BAT" class="Default">
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="POS_2" pintype="power_out"/>
+      <node ref="U2" pin="2" pinfunction="BAT_2" pintype="power_in"/>
+    </net>
+    <net code="4" name="BCLK" class="Default">
+      <node ref="U1" pin="14" pinfunction="IO26_14" pintype="output"/>
+      <node ref="U5" pin="29" pinfunction="BCLK_29" pintype="input"/>
+    </net>
+    <net code="5" name="BLUE" class="Default">
+      <node ref="RN1" pin="3" pinfunction="B2_3" pintype="passive"/>
+      <node ref="U1" pin="34" pinfunction="IO21_34" pintype="output"/>
+    </net>
+    <net code="6" name="BOOT" class="Default">
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="TP5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="IO0_21" pintype="output"/>
+      <node ref="U5" pin="28" pinfunction="MCLK_28" pintype="input"/>
+    </net>
+    <net code="7" name="CC1" class="Default">
+      <node ref="D2" pin="3" pinfunction="IO1_3" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="A5_3" pintype="passive"/>
+      <node ref="RN2" pin="1" pinfunction="A1_1" pintype="passive"/>
+    </net>
+    <net code="8" name="CC2" class="Default">
+      <node ref="D3" pin="3" pinfunction="IO1_3" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="B5_4" pintype="passive"/>
+      <node ref="RN2" pin="4" pinfunction="D1_4" pintype="passive"/>
+    </net>
+    <net code="9" name="CE_ALLOW_N" class="Default">
+      <node ref="Q1" pin="3" pinfunction="D2_3" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+    </net>
+    <net code="10" name="CE_N" class="Default">
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="CE_N_4" pintype="input"/>
+    </net>
+    <net code="11" name="CLK_DRV" class="Default">
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="Y1_6" pintype="tri_state"/>
+    </net>
+    <net code="12" name="COLD_OK" class="Default">
+      <node ref="Q1" pin="2" pinfunction="G1_2" pintype="passive"/>
+      <node ref="R34" pin="1" pintype="passive"/>
+      <node ref="U7" pin="1" pinfunction="OUTA_1" pintype="output"/>
+    </net>
+    <net code="13" name="COLD_REF" class="Default">
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="R32" pin="1" pintype="passive"/>
+      <node ref="U7" pin="3" pinfunction="INA_P_3" pintype="input"/>
+    </net>
+    <net code="14" name="CONT" class="Default">
+      <node ref="R39" pin="1" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="IO23_31" pintype="output"/>
+      <node ref="U9" pin="4" pinfunction="PA1_4" pintype="input"/>
+    </net>
+    <net code="15" name="CONTACT" class="Default">
+      <node ref="D6" pin="1" pinfunction="IO_1" pintype="passive"/>
+      <node ref="J3" pin="4" pinfunction="TIP_NC_4" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+    </net>
+    <net code="16" name="CPCA" class="Default">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="U5" pin="8" pinfunction="CPCA_8" pintype="passive"/>
+    </net>
+    <net code="17" name="CPCB" class="Default">
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="U5" pin="10" pinfunction="CPCB_10" pintype="passive"/>
+    </net>
+    <net code="18" name="CP_N" class="Default">
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="U5" pin="12" pinfunction="CPVOUTN_12" pintype="output"/>
+    </net>
+    <net code="19" name="CP_P" class="Default">
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="U5" pin="11" pinfunction="CPVOUTP_11" pintype="output"/>
+    </net>
+    <net code="20" name="EN" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="TP6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="EN_8" pintype="input"/>
+    </net>
+    <net code="21" name="FET_MID" class="Default">
+      <node ref="Q1" pin="4" pinfunction="S2_4" pintype="passive"/>
+      <node ref="Q1" pin="6" pinfunction="D1_6" pintype="passive"/>
+    </net>
+    <net code="22" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C27" pin="2" pintype="passive"/>
+      <node ref="C28" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C30" pin="2" pintype="passive"/>
+      <node ref="C34" pin="2" pintype="passive"/>
+      <node ref="C35" pin="2" pintype="passive"/>
+      <node ref="C36" pin="2" pintype="passive"/>
+      <node ref="C37" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D2" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="D3" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="D4" pin="2" pinfunction="RET_2" pintype="passive"/>
+      <node ref="D5" pin="2" pinfunction="RET_2" pintype="passive"/>
+      <node ref="D6" pin="2" pinfunction="RET_2" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="B12_1" pintype="passive"/>
+      <node ref="J1" pin="10" pinfunction="SH4_10" pintype="passive"/>
+      <node ref="J1" pin="6" pinfunction="A12_6" pintype="passive"/>
+      <node ref="J1" pin="7" pinfunction="SH1_7" pintype="passive"/>
+      <node ref="J1" pin="8" pinfunction="SH2_8" pintype="passive"/>
+      <node ref="J1" pin="9" pinfunction="SH3_9" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="NEG_1" pintype="power_out"/>
+      <node ref="J3" pin="2" pinfunction="RET2_2" pintype="passive"/>
+      <node ref="J3" pin="5" pinfunction="RET5_5" pintype="passive"/>
+      <node ref="MK1" pin="2" pinfunction="LR_2" pintype="power_in"/>
+      <node ref="MK1" pin="5" pinfunction="GND5_5" pintype="power_in"/>
+      <node ref="MK1" pin="6" pinfunction="GND6_6" pintype="power_in"/>
+      <node ref="MK1" pin="7" pinfunction="GND7_7" pintype="power_in"/>
+      <node ref="MK1" pin="8" pinfunction="GND8_8" pintype="power_in"/>
+      <node ref="MK2" pin="5" pinfunction="GND5_5" pintype="power_in"/>
+      <node ref="MK2" pin="6" pinfunction="GND6_6" pintype="power_in"/>
+      <node ref="MK2" pin="7" pinfunction="GND7_7" pintype="power_in"/>
+      <node ref="MK2" pin="8" pinfunction="GND8_8" pintype="power_in"/>
+      <node ref="Q1" pin="1" pinfunction="S1_1" pintype="passive"/>
+      <node ref="Q3" pin="2" pinfunction="E_2" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="R24" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R33" pin="2" pintype="passive"/>
+      <node ref="R34" pin="2" pintype="passive"/>
+      <node ref="R35" pin="2" pintype="passive"/>
+      <node ref="R36" pin="2" pintype="passive"/>
+      <node ref="R37" pin="2" pintype="passive"/>
+      <node ref="R39" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R42" pin="2" pintype="passive"/>
+      <node ref="R43" pin="2" pintype="passive"/>
+      <node ref="R44" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="RN2" pin="5" pinfunction="D2_5" pintype="passive"/>
+      <node ref="RN2" pin="8" pinfunction="A2_8" pintype="passive"/>
+      <node ref="RT1" pin="2" pinfunction="RET_2" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="NO_1_1" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="NO_2_2" pintype="passive"/>
+      <node ref="SW2" pin="3" pinfunction="THROW3_3" pintype="passive"/>
+      <node ref="TP3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U1" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U1" pin="27" pinfunction="GND_27" pintype="power_in"/>
+      <node ref="U1" pin="38" pinfunction="GND_38" pintype="power_in"/>
+      <node ref="U1" pin="39" pinfunction="GND_39" pintype="power_in"/>
+      <node ref="U1" pin="40" pinfunction="GND_40" pintype="power_in"/>
+      <node ref="U1" pin="41" pinfunction="GND_41" pintype="power_in"/>
+      <node ref="U1" pin="42" pinfunction="GND_42" pintype="power_in"/>
+      <node ref="U1" pin="43" pinfunction="GND_43" pintype="power_in"/>
+      <node ref="U1" pin="44" pinfunction="GND_44" pintype="power_in"/>
+      <node ref="U1" pin="45" pinfunction="GND_45" pintype="power_in"/>
+      <node ref="U1" pin="46" pinfunction="GND_46" pintype="power_in"/>
+      <node ref="U1" pin="47" pinfunction="GND_47" pintype="power_in"/>
+      <node ref="U1" pin="48" pinfunction="GND_48" pintype="power_in"/>
+      <node ref="U1" pin="49" pinfunction="GND_49" pintype="power_in"/>
+      <node ref="U1" pin="50" pinfunction="GND_50" pintype="power_in"/>
+      <node ref="U1" pin="51" pinfunction="GND_51" pintype="power_in"/>
+      <node ref="U1" pin="52" pinfunction="GND_52" pintype="power_in"/>
+      <node ref="U1" pin="53" pinfunction="GND_53" pintype="power_in"/>
+      <node ref="U1" pin="54" pinfunction="GND_54" pintype="power_in"/>
+      <node ref="U1" pin="55" pinfunction="EP_55" pintype="power_in"/>
+      <node ref="U10" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U10" pin="3" pinfunction="A_3" pintype="power_in"/>
+      <node ref="U2" pin="11" pinfunction="EP_11" pintype="power_in"/>
+      <node ref="U2" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U4" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U5" pin="14" pinfunction="HPOUTFB_14" pintype="power_in"/>
+      <node ref="U5" pin="17" pinfunction="LINEOUTFB_17" pintype="power_in"/>
+      <node ref="U5" pin="22" pinfunction="AGND_22" pintype="power_in"/>
+      <node ref="U5" pin="33" pinfunction="EP_33" pintype="power_in"/>
+      <node ref="U5" pin="5" pinfunction="DGND_5" pintype="power_in"/>
+      <node ref="U5" pin="9" pinfunction="CPGND_9" pintype="power_in"/>
+      <node ref="U6" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U7" pin="4" pinfunction="VEE_4" pintype="power_in"/>
+      <node ref="U8" pin="11" pinfunction="EP_11" pintype="power_in"/>
+      <node ref="U8" pin="4" pinfunction="NC1_4" pintype="power_in"/>
+      <node ref="U8" pin="6" pinfunction="GND_6" pintype="power_in"/>
+      <node ref="U8" pin="8" pinfunction="NC2_8" pintype="power_in"/>
+      <node ref="U9" pin="8" pinfunction="GND_8" pintype="power_in"/>
+    </net>
+    <net code="23" name="GREEN" class="Default">
+      <node ref="RN1" pin="4" pinfunction="G2_4" pintype="passive"/>
+      <node ref="U1" pin="32" pinfunction="IO19_32" pintype="output"/>
+    </net>
+    <net code="24" name="HOT_OK" class="Default">
+      <node ref="Q1" pin="5" pinfunction="G2_5" pintype="passive"/>
+      <node ref="R35" pin="1" pintype="passive"/>
+      <node ref="U7" pin="7" pinfunction="OUTB_7" pintype="output"/>
+    </net>
+    <net code="25" name="HOT_REF" class="Default">
+      <node ref="R32" pin="2" pintype="passive"/>
+      <node ref="R33" pin="1" pintype="passive"/>
+      <node ref="U7" pin="6" pinfunction="INB_N_6" pintype="input"/>
+    </net>
+    <net code="26" name="HPL" class="Default">
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="U5" pin="13" pinfunction="HPOUTL_13" pintype="output"/>
+      <node ref="U8" pin="2" pinfunction="NO1_2" pintype="passive"/>
+    </net>
+    <net code="27" name="HPR" class="Default">
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="U5" pin="15" pinfunction="HPOUTR_15" pintype="output"/>
+      <node ref="U8" pin="10" pinfunction="NO2_10" pintype="passive"/>
+    </net>
+    <net code="28" name="ISET" class="Default">
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="ISET_8" pintype="passive"/>
+    </net>
+    <net code="29" name="JACK" class="Default">
+      <node ref="R22" pin="1" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="I35_10" pintype="input"/>
+    </net>
+    <net code="30" name="K_B" class="Default">
+      <node ref="D1" pin="4" pinfunction="BLUE_4" pintype="passive"/>
+      <node ref="RN1" pin="2" pinfunction="B1_2" pintype="passive"/>
+    </net>
+    <net code="31" name="K_G" class="Default">
+      <node ref="D1" pin="3" pinfunction="GREEN_3" pintype="passive"/>
+      <node ref="RN1" pin="1" pinfunction="G1_1" pintype="passive"/>
+    </net>
+    <net code="32" name="K_R" class="Default">
+      <node ref="D1" pin="2" pinfunction="RED_2" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+    </net>
+    <net code="33" name="LAMP_A" class="Default">
+      <node ref="D7" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="R38" pin="2" pintype="passive"/>
+    </net>
+    <net code="34" name="LAMP_K" class="Default">
+      <node ref="D7" pin="2" pinfunction="K_2" pintype="passive"/>
+      <node ref="U9" pin="2" pinfunction="PA6_2" pintype="output"/>
+    </net>
+    <net code="35" name="LRCLK" class="Default">
+      <node ref="U1" pin="15" pinfunction="IO27_15" pintype="output"/>
+      <node ref="U5" pin="30" pinfunction="LRCLK_30" pintype="input"/>
+    </net>
+    <net code="36" name="MBIAS" class="Default">
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="U5" pin="20" pinfunction="MICBIAS_20" pintype="output"/>
+    </net>
+    <net code="37" name="MIC_CLK" class="Default">
+      <node ref="MK1" pin="3" pinfunction="CLOCK_3" pintype="input"/>
+      <node ref="MK2" pin="3" pinfunction="CLOCK_3" pintype="input"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+    </net>
+    <net code="38" name="MIC_DATA" class="Default">
+      <node ref="MK1" pin="4" pinfunction="DATA_4" pintype="tri_state"/>
+      <node ref="MK2" pin="4" pinfunction="DATA_4" pintype="tri_state"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="A2_5" pintype="input"/>
+    </net>
+    <net code="39" name="MIC_OE_N" class="Default">
+      <node ref="R41" pin="2" pintype="passive"/>
+      <node ref="U10" pin="4" pinfunction="Y_4" pintype="output"/>
+      <node ref="U4" pin="1" pinfunction="OE1_N_1" pintype="input"/>
+      <node ref="U4" pin="7" pinfunction="OE2_N_7" pintype="input"/>
+    </net>
+    <net code="40" name="NTC" class="Default">
+      <node ref="R30" pin="2" pintype="passive"/>
+      <node ref="RT1" pin="1" pinfunction="NTC_1" pintype="passive"/>
+      <node ref="U7" pin="2" pinfunction="INA_N_2" pintype="input"/>
+      <node ref="U7" pin="5" pinfunction="INB_P_5" pintype="input"/>
+    </net>
+    <net code="41" name="OPT_N" class="Default">
+      <node ref="Q3" pin="1" pinfunction="C_1" pintype="passive"/>
+      <node ref="R40" pin="2" pintype="passive"/>
+      <node ref="U10" pin="6" pinfunction="C_6" pintype="input"/>
+      <node ref="U9" pin="5" pinfunction="PA2_5" pintype="input"/>
+    </net>
+    <net code="42" name="PTT_N" class="Default">
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="3" pinfunction="NO_3_3" pintype="passive"/>
+      <node ref="SW1" pin="4" pinfunction="NO_4_4" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="I36_4" pintype="input"/>
+      <node ref="U9" pin="7" pinfunction="PA3_7" pintype="input"/>
+    </net>
+    <net code="43" name="QUAL" class="Default">
+      <node ref="R42" pin="1" pintype="passive"/>
+      <node ref="U10" pin="1" pinfunction="B_1" pintype="input"/>
+      <node ref="U9" pin="3" pinfunction="PA7_3" pintype="output"/>
+    </net>
+    <net code="44" name="RAW_CLK" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="IO32_11" pintype="output"/>
+      <node ref="U4" pin="2" pinfunction="A1_2" pintype="input"/>
+    </net>
+    <net code="45" name="RED" class="Default">
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U1" pin="30" pinfunction="IO18_30" pintype="output"/>
+    </net>
+    <net code="46" name="RING" class="Default">
+      <node ref="D5" pin="1" pinfunction="IO_1" pintype="passive"/>
+      <node ref="J3" pin="6" pinfunction="RING1_6" pintype="passive"/>
+      <node ref="R24" pin="1" pintype="passive"/>
+      <node ref="U8" pin="9" pinfunction="COM2_9" pintype="passive"/>
+    </net>
+    <net code="47" name="RUN" class="Default">
+      <node ref="SW2" pin="2" pinfunction="WIPER_2" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="48" name="RX0" class="Default">
+      <node ref="TP2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="35" pinfunction="RXD0_35" pintype="input"/>
+    </net>
+    <net code="49" name="RX_PDM" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="I34_9" pintype="input"/>
+      <node ref="U4" pin="3" pinfunction="Y2_3" pintype="tri_state"/>
+    </net>
+    <net code="50" name="SCL" class="Default">
+      <node ref="RN3" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="IO14_16" pintype="bidirectional"/>
+      <node ref="U5" pin="2" pinfunction="SCLK_2" pintype="bidirectional"/>
+    </net>
+    <net code="51" name="SDA" class="Default">
+      <node ref="RN3" pin="4" pinfunction="D1_4" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="IO13_18" pintype="bidirectional"/>
+      <node ref="U5" pin="3" pinfunction="SDA_3" pintype="bidirectional"/>
+    </net>
+    <net code="52" name="SYS" class="Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="THROW1_1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="SYS_1" pintype="power_out"/>
+      <node ref="U3" pin="1" pinfunction="IN_1" pintype="power_in"/>
+    </net>
+    <net code="53" name="TIP" class="Default">
+      <node ref="D4" pin="1" pinfunction="IO_1" pintype="passive"/>
+      <node ref="J3" pin="3" pinfunction="TIP_3" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="U8" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="54" name="TS" class="Default">
+      <node ref="R36" pin="1" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="TS_6" pintype="passive"/>
+    </net>
+    <net code="55" name="TX0" class="Default">
+      <node ref="TP1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="36" pinfunction="TXD0_36" pintype="output"/>
+    </net>
+    <net code="56" name="UPDI" class="Default">
+      <node ref="TP7" pin="1" pintype="passive"/>
+      <node ref="U9" pin="6" pinfunction="PA0_6" pintype="bidirectional"/>
+    </net>
+    <net code="57" name="V18" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="C28" pin="1" pintype="passive"/>
+      <node ref="U5" pin="19" pinfunction="MICVDD_19" pintype="power_in"/>
+      <node ref="U5" pin="23" pinfunction="AVDD_23" pintype="power_in"/>
+      <node ref="U5" pin="6" pinfunction="DCVDD_6" pintype="power_in"/>
+      <node ref="U5" pin="7" pinfunction="CPVDD_7" pintype="power_in"/>
+      <node ref="U6" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+    </net>
+    <net code="58" name="V33" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C27" pin="1" pintype="passive"/>
+      <node ref="C34" pin="1" pintype="passive"/>
+      <node ref="C35" pin="1" pintype="passive"/>
+      <node ref="C36" pin="1" pintype="passive"/>
+      <node ref="C37" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="CA_1" pintype="passive"/>
+      <node ref="MK1" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+      <node ref="MK2" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+      <node ref="MK2" pin="2" pinfunction="LR_2" pintype="power_in"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="R38" pin="1" pintype="passive"/>
+      <node ref="R40" pin="1" pintype="passive"/>
+      <node ref="R41" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="RN3" pin="5" pinfunction="D2_5" pintype="passive"/>
+      <node ref="RN3" pin="8" pinfunction="A2_8" pintype="passive"/>
+      <node ref="TP4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="V33_3" pintype="power_in"/>
+      <node ref="U10" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+      <node ref="U3" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+      <node ref="U4" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U5" pin="4" pinfunction="DBVDD_4" pintype="power_in"/>
+      <node ref="U6" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U6" pin="3" pinfunction="EN_3" pintype="power_in"/>
+      <node ref="U8" pin="1" pinfunction="VCC_1" pintype="power_in"/>
+      <node ref="U9" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+    </net>
+    <net code="59" name="VBUS" class="Default">
+      <node ref="C30" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="D2" pin="5" pinfunction="IO2_5" pintype="passive"/>
+      <node ref="D3" pin="5" pinfunction="IO2_5" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="B9_2" pintype="power_out"/>
+      <node ref="J1" pin="5" pinfunction="A9_5" pintype="passive"/>
+      <node ref="R30" pin="1" pintype="passive"/>
+      <node ref="R31" pin="1" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="IN_10" pintype="power_in"/>
+      <node ref="U7" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+    </net>
+    <net code="60" name="VMID" class="Default">
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="U5" pin="21" pinfunction="VMIDC_21" pintype="output"/>
+    </net>
+    <net code="61" name="VSET" class="Default">
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="ILIM_7" pintype="passive"/>
+    </net>
+    <net code="62" name="ZL" class="Default">
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="R43" pin="1" pintype="passive"/>
+    </net>
+    <net code="63" name="ZR" class="Default">
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="R44" pin="1" pintype="passive"/>
+    </net>
+    <net code="64" name="unconnected-(D2-NC1-Pad1)" class="Default">
+      <node ref="D2" pin="1" pinfunction="NC1_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(D2-NC2-Pad2)" class="Default">
+      <node ref="D2" pin="2" pinfunction="NC2_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(D3-NC1-Pad1)" class="Default">
+      <node ref="D3" pin="1" pinfunction="NC1_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(D3-NC2-Pad2)" class="Default">
+      <node ref="D3" pin="2" pinfunction="NC2_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(J2-MP1-Pad3)" class="Default">
+      <node ref="J2" pin="3" pinfunction="MP1_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(J2-MP2-Pad4)" class="Default">
+      <node ref="J2" pin="4" pinfunction="MP2_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(J3-R1_NC-Pad7)" class="Default">
+      <node ref="J3" pin="7" pinfunction="R1_NC_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(RN2-B1-Pad2)" class="Default">
+      <node ref="RN2" pin="2" pinfunction="B1_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(RN2-B2-Pad7)" class="Default">
+      <node ref="RN2" pin="7" pinfunction="B2_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(RN2-C1-Pad3)" class="Default">
+      <node ref="RN2" pin="3" pinfunction="C1_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(RN2-C2-Pad6)" class="Default">
+      <node ref="RN2" pin="6" pinfunction="C2_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(RN3-B1-Pad2)" class="Default">
+      <node ref="RN3" pin="2" pinfunction="B1_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(RN3-B2-Pad7)" class="Default">
+      <node ref="RN3" pin="7" pinfunction="B2_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(RN3-C1-Pad3)" class="Default">
+      <node ref="RN3" pin="3" pinfunction="C1_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(RN3-C2-Pad6)" class="Default">
+      <node ref="RN3" pin="6" pinfunction="C2_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U1-I37-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="I37_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(U1-I38-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="I38_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(U1-I39-Pad7)" class="Default">
+      <node ref="U1" pin="7" pinfunction="I39_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(U1-IO2-Pad20)" class="Default">
+      <node ref="U1" pin="20" pinfunction="IO2_20" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(U1-IO5-Pad29)" class="Default">
+      <node ref="U1" pin="29" pinfunction="IO5_29" pintype="passive+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U1-IO9-Pad25)" class="Default">
+      <node ref="U1" pin="25" pinfunction="IO9_25" pintype="passive+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U1-IO10-Pad26)" class="Default">
+      <node ref="U1" pin="26" pinfunction="IO10_26" pintype="passive+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(U1-IO12-Pad17)" class="Default">
+      <node ref="U1" pin="17" pinfunction="IO12_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(U1-IO15-Pad19)" class="Default">
+      <node ref="U1" pin="19" pinfunction="IO15_19" pintype="passive+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(U1-IO22-Pad33)" class="Default">
+      <node ref="U1" pin="33" pinfunction="IO22_33" pintype="passive+no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(U1-IO33-Pad12)" class="Default">
+      <node ref="U1" pin="12" pinfunction="IO33_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(U1-NC23-Pad23)" class="Default">
+      <node ref="U1" pin="23" pinfunction="NC23_23" pintype="passive+no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(U1-NC24-Pad24)" class="Default">
+      <node ref="U1" pin="24" pinfunction="NC24_24" pintype="passive+no_connect"/>
+    </net>
+    <net code="92" name="unconnected-(U1-NC28-Pad28)" class="Default">
+      <node ref="U1" pin="28" pinfunction="NC28_28" pintype="passive+no_connect"/>
+    </net>
+    <net code="93" name="unconnected-(U1-NC37-Pad37)" class="Default">
+      <node ref="U1" pin="37" pinfunction="NC37_37" pintype="passive+no_connect"/>
+    </net>
+    <net code="94" name="unconnected-(U2-STAT1-Pad9)" class="Default">
+      <node ref="U2" pin="9" pinfunction="STAT1_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="95" name="unconnected-(U2-STAT2-Pad3)" class="Default">
+      <node ref="U2" pin="3" pinfunction="STAT2_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="96" name="unconnected-(U3-NC-Pad4)" class="Default">
+      <node ref="U3" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="97" name="unconnected-(U5-ADCDAT-Pad31)" class="Default">
+      <node ref="U5" pin="31" pinfunction="ADCDAT_31" pintype="passive+no_connect"/>
+    </net>
+    <net code="98" name="unconnected-(U5-GPIO1-Pad1)" class="Default">
+      <node ref="U5" pin="1" pinfunction="GPIO1_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="99" name="unconnected-(U5-IN1L-Pad27)" class="Default">
+      <node ref="U5" pin="27" pinfunction="IN1L_27" pintype="passive+no_connect"/>
+    </net>
+    <net code="100" name="unconnected-(U5-IN1R-Pad25)" class="Default">
+      <node ref="U5" pin="25" pinfunction="IN1R_25" pintype="passive+no_connect"/>
+    </net>
+    <net code="101" name="unconnected-(U5-IN2L-Pad26)" class="Default">
+      <node ref="U5" pin="26" pinfunction="IN2L_26" pintype="passive+no_connect"/>
+    </net>
+    <net code="102" name="unconnected-(U5-IN2R-Pad24)" class="Default">
+      <node ref="U5" pin="24" pinfunction="IN2R_24" pintype="passive+no_connect"/>
+    </net>
+    <net code="103" name="unconnected-(U5-LINEOUTL-Pad16)" class="Default">
+      <node ref="U5" pin="16" pinfunction="LINEOUTL_16" pintype="passive+no_connect"/>
+    </net>
+    <net code="104" name="unconnected-(U5-LINEOUTR-Pad18)" class="Default">
+      <node ref="U5" pin="18" pinfunction="LINEOUTR_18" pintype="passive+no_connect"/>
+    </net>
+    <net code="105" name="unconnected-(U6-NC-Pad4)" class="Default">
+      <node ref="U6" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

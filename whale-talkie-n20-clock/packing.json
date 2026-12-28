@@ -1,0 +1,80 @@
+{
+  "board_diameter_mm": 58,
+  "seat_diameter_mm": 6.7,
+  "seats": {
+    "H1": {
+      "xy_mm": [
+        39.136102,
+        9.080591
+      ],
+      "clockwise_from_top_deg": 17.29431,
+      "nearest_ref": "U7",
+      "component_gap_mm": 0.35693,
+      "center_to_edge_mm": 4.995349,
+      "web_mm": 3.29535,
+      "increase_mm": 1.0,
+      "cell_gap_mm": 0.94125,
+      "antenna_keepout_gap_mm": 15.18241,
+      "slot_gap_mm": 0.36541
+    },
+    "H2": {
+      "xy_mm": [
+        52.333434,
+        44.934691
+      ],
+      "clockwise_from_top_deg": 122.46163,
+      "nearest_ref": "TP1",
+      "component_gap_mm": 0.33983,
+      "center_to_edge_mm": 4.901146,
+      "web_mm": 3.20115,
+      "increase_mm": 1.0,
+      "cell_gap_mm": 4.76027,
+      "antenna_keepout_gap_mm": 0.33469,
+      "slot_gap_mm": 36.58941
+    },
+    "H3": {
+      "xy_mm": [
+        10.348768,
+        42.561576
+      ],
+      "clockwise_from_top_deg": 243.99666,
+      "nearest_ref": "R24",
+      "component_gap_mm": 0.39809,
+      "center_to_edge_mm": 4.910111,
+      "web_mm": 3.21011,
+      "increase_mm": 1.0,
+      "cell_gap_mm": 1.54246,
+      "antenna_keepout_gap_mm": 37.97205,
+      "slot_gap_mm": 35.11391
+    }
+  },
+  "spacings_deg": [
+    105.16733,
+    121.53502,
+    133.29765
+  ],
+  "minimum_component_gap_mm": 0.33983,
+  "cell_center_mm": [
+    31.1,
+    30.65
+  ],
+  "cell_clockwise_deg": 6.0,
+  "cell_corners_mm": [
+    [
+      47.40208,
+      14.264269
+    ],
+    [
+      43.639055,
+      50.067057
+    ],
+    [
+      14.79792,
+      47.035731
+    ],
+    [
+      18.560945,
+      11.232943
+    ]
+  ]
+}
