@@ -1,0 +1,47 @@
+{
+  "fix_parts": [
+    "D1",
+    "D7",
+    "H1",
+    "H2",
+    "J1",
+    "J2",
+    "J3",
+    "MK1",
+    "MK2",
+    "Q3",
+    "RT1",
+    "SW1",
+    "SW2",
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4",
+    "TP5",
+    "TP6",
+    "U1"
+  ],
+  "unfix_parts": [
+    "TP7"
+  ],
+  "explicit_nuclei": [
+    "U2",
+    "U3",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9"
+  ],
+  "extra_keepouts": [
+    {
+      "id": "lanyard_stress",
+      "x0_mm": 125.5,
+      "y0_mm": 56.1,
+      "x1_mm": 138.5,
+      "y1_mm": 63.5,
+      "gap_mm": 0.2,
+      "kind": "mech"
+    }
+  ]
+}
