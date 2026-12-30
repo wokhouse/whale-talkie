@@ -1,0 +1,2 @@
+(fp_lib_table (version 7) (lib (name "Talk")(type "KiCad")(uri "${KIPRJMOD}/Talk.pretty")(options "")(descr "whale-talkie N20"))  (lib (name "TalkCompact")(type "KiCad")(uri "${KIPRJMOD}/TalkCompact.pretty")(options "")(descr ""))
+)

@@ -1,0 +1,1391 @@
+{
+  "stats": {
+    "tp": {
+      "count": 7,
+      "edge_med_mm": 0.94,
+      "edge_max_mm": 2.38,
+      "center_med_mm": 2.06,
+      "center_max_mm": 3.41,
+      "closer_to_other_count": 2,
+      "worst_3": [
+        [
+          "TP6",
+          "TP6",
+          2.38,
+          3.41
+        ],
+        [
+          "TP3",
+          "TP3",
+          1.16,
+          2.48
+        ],
+        [
+          "TP7",
+          "TP7",
+          1.16,
+          2.48
+        ]
+      ]
+    },
+    "func": {
+      "count": 6,
+      "edge_med_mm": 2.06,
+      "edge_max_mm": 3.61,
+      "center_med_mm": 6.06,
+      "center_max_mm": 11.58,
+      "closer_to_other_count": 4,
+      "worst_3": [
+        [
+          "HP",
+          "J3",
+          3.61,
+          11.58
+        ],
+        [
+          "USB",
+          "J1",
+          1.68,
+          7.89
+        ],
+        [
+          "BAT-",
+          "J2",
+          1.34,
+          6.5
+        ]
+      ]
+    },
+    "refdes": {
+      "count": 18,
+      "edge_med_mm": 1.05,
+      "edge_max_mm": 1.42,
+      "center_med_mm": 2.54,
+      "center_max_mm": 3.98,
+      "closer_to_other_count": 0,
+      "worst_3": [
+        [
+          "U9",
+          "U9",
+          1.09,
+          3.98
+        ],
+        [
+          "U5",
+          "U5",
+          1.15,
+          3.76
+        ],
+        [
+          "U4",
+          "U4",
+          1.11,
+          3.32
+        ]
+      ]
+    },
+    "back_refdes": {
+      "count": 36,
+      "edge_med_mm": 1.18,
+      "edge_max_mm": 4.28,
+      "center_med_mm": 2.38,
+      "center_max_mm": 5.25,
+      "closer_to_other_count": 20,
+      "worst_3": [
+        [
+          "Q1",
+          "Q1",
+          3.87,
+          5.25
+        ],
+        [
+          "R14",
+          "R14",
+          4.28,
+          5.25
+        ],
+        [
+          "C18",
+          "C18",
+          4.09,
+          5.0
+        ]
+      ]
+    }
+  },
+  "labels": [
+    {
+      "label": "TP1",
+      "owner": "TP1",
+      "kind": "tp",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        123.58,
+        88.61
+      ],
+      "owner_xy": [
+        123.11,
+        90.5
+      ],
+      "dist_center_mm": 1.94,
+      "dist_edge_mm": 0.94,
+      "nearest_other": "D8",
+      "dist_other_edge_mm": 1.05,
+      "closer_to_other": false
+    },
+    {
+      "label": "TP2",
+      "owner": "TP2",
+      "kind": "tp",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        126.69,
+        88.72
+      ],
+      "owner_xy": [
+        125.65,
+        90.5
+      ],
+      "dist_center_mm": 2.06,
+      "dist_edge_mm": 0.84,
+      "nearest_other": "TP3",
+      "dist_other_edge_mm": 1.0,
+      "closer_to_other": false
+    },
+    {
+      "label": "TP3",
+      "owner": "TP3",
+      "kind": "tp",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        126.64,
+        92.44
+      ],
+      "owner_xy": [
+        128.19,
+        90.5
+      ],
+      "dist_center_mm": 2.48,
+      "dist_edge_mm": 1.16,
+      "nearest_other": "TP2",
+      "dist_other_edge_mm": 1.0,
+      "closer_to_other": true
+    },
+    {
+      "label": "TP4",
+      "owner": "TP4",
+      "kind": "tp",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        130.56,
+        88.67
+      ],
+      "owner_xy": [
+        130.73,
+        90.5
+      ],
+      "dist_center_mm": 1.83,
+      "dist_edge_mm": 0.88,
+      "nearest_other": "D6",
+      "dist_other_edge_mm": 1.11,
+      "closer_to_other": false
+    },
+    {
+      "label": "TP5",
+      "owner": "TP5",
+      "kind": "tp",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        133.74,
+        88.61
+      ],
+      "owner_xy": [
+        133.27,
+        90.5
+      ],
+      "dist_center_mm": 1.94,
+      "dist_edge_mm": 0.94,
+      "nearest_other": "R2",
+      "dist_other_edge_mm": 1.07,
+      "closer_to_other": false
+    },
+    {
+      "label": "TP6",
+      "owner": "TP6",
+      "kind": "tp",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        135.03,
+        93.82
+      ],
+      "owner_xy": [
+        135.81,
+        90.5
+      ],
+      "dist_center_mm": 3.41,
+      "dist_edge_mm": 2.38,
+      "nearest_other": "R37",
+      "dist_other_edge_mm": 1.14,
+      "closer_to_other": true
+    },
+    {
+      "label": "TP7",
+      "owner": "TP7",
+      "kind": "tp",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        127.65,
+        75.89
+      ],
+      "owner_xy": [
+        129.19,
+        73.94
+      ],
+      "dist_center_mm": 2.48,
+      "dist_edge_mm": 1.16,
+      "nearest_other": "R8",
+      "dist_other_edge_mm": 1.61,
+      "closer_to_other": false
+    },
+    {
+      "label": "LIVE",
+      "owner": "D7",
+      "kind": "func",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        118.18,
+        63.81
+      ],
+      "owner_xy": [
+        119.6,
+        60.52
+      ],
+      "dist_center_mm": 3.58,
+      "dist_edge_mm": 2.0,
+      "nearest_other": "R38",
+      "dist_other_edge_mm": 0.99,
+      "closer_to_other": true
+    },
+    {
+      "label": "NTC",
+      "owner": "RT1",
+      "kind": "func",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        111.66,
+        94.46
+      ],
+      "owner_xy": [
+        111.7,
+        89.39
+      ],
+      "dist_center_mm": 5.07,
+      "dist_edge_mm": 2.48,
+      "nearest_other": "R30",
+      "dist_other_edge_mm": 1.03,
+      "closer_to_other": true
+    },
+    {
+      "label": "BAT-",
+      "owner": "J2",
+      "kind": "func",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        109.76,
+        72.88
+      ],
+      "owner_xy": [
+        111.55,
+        79.13
+      ],
+      "dist_center_mm": 6.5,
+      "dist_edge_mm": 1.34,
+      "nearest_other": "C18",
+      "dist_other_edge_mm": 4.57,
+      "closer_to_other": false
+    },
+    {
+      "label": "HP",
+      "owner": "J3",
+      "kind": "func",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        130.49,
+        96.61
+      ],
+      "owner_xy": [
+        119.07,
+        98.55
+      ],
+      "dist_center_mm": 11.58,
+      "dist_edge_mm": 3.61,
+      "nearest_other": "U8",
+      "dist_other_edge_mm": 0.97,
+      "closer_to_other": true
+    },
+    {
+      "label": "USB",
+      "owner": "J1",
+      "kind": "func",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        124.2,
+        104.28
+      ],
+      "owner_xy": [
+        132.0,
+        105.45
+      ],
+      "dist_center_mm": 7.89,
+      "dist_edge_mm": 1.68,
+      "nearest_other": "J3",
+      "dist_other_edge_mm": 2.73,
+      "closer_to_other": false
+    },
+    {
+      "label": "PWR",
+      "owner": "SW2",
+      "kind": "func",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        138.46,
+        62.55
+      ],
+      "owner_xy": [
+        143.63,
+        64.76
+      ],
+      "dist_center_mm": 5.62,
+      "dist_edge_mm": 2.13,
+      "nearest_other": "C5",
+      "dist_other_edge_mm": 1.2,
+      "closer_to_other": true
+    },
+    {
+      "label": "D1",
+      "owner": "D1",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        133.84,
+        73.89
+      ],
+      "owner_xy": [
+        132.0,
+        75.8
+      ],
+      "dist_center_mm": 2.65,
+      "dist_edge_mm": 1.11,
+      "nearest_other": "R47",
+      "dist_other_edge_mm": 1.24,
+      "closer_to_other": false
+    },
+    {
+      "label": "D7",
+      "owner": "D7",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        122.28,
+        59.48
+      ],
+      "owner_xy": [
+        119.6,
+        60.52
+      ],
+      "dist_center_mm": 2.87,
+      "dist_edge_mm": 1.42,
+      "nearest_other": "Q3",
+      "dist_other_edge_mm": 2.79,
+      "closer_to_other": false
+    },
+    {
+      "label": "Q3",
+      "owner": "Q3",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        123.43,
+        64.98
+      ],
+      "owner_xy": [
+        121.4,
+        63.64
+      ],
+      "dist_center_mm": 2.43,
+      "dist_edge_mm": 1.41,
+      "nearest_other": "R40",
+      "dist_other_edge_mm": 3.32,
+      "closer_to_other": false
+    },
+    {
+      "label": "U4",
+      "owner": "U4",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        149.05,
+        69.14
+      ],
+      "owner_xy": [
+        147.44,
+        72.05
+      ],
+      "dist_center_mm": 3.32,
+      "dist_edge_mm": 1.11,
+      "nearest_other": "R7",
+      "dist_other_edge_mm": 1.31,
+      "closer_to_other": false
+    },
+    {
+      "label": "U5",
+      "owner": "U5",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        123.99,
+        74.2
+      ],
+      "owner_xy": [
+        120.3,
+        73.5
+      ],
+      "dist_center_mm": 3.76,
+      "dist_edge_mm": 1.15,
+      "nearest_other": "C40",
+      "dist_other_edge_mm": 1.55,
+      "closer_to_other": false
+    },
+    {
+      "label": "U6",
+      "owner": "U6",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        143.41,
+        95.53
+      ],
+      "owner_xy": [
+        142.79,
+        92.94
+      ],
+      "dist_center_mm": 2.65,
+      "dist_edge_mm": 0.89,
+      "nearest_other": "D2",
+      "dist_other_edge_mm": 2.93,
+      "closer_to_other": false
+    },
+    {
+      "label": "U9",
+      "owner": "U9",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        126.91,
+        70.16
+      ],
+      "owner_xy": [
+        130.69,
+        68.94
+      ],
+      "dist_center_mm": 3.98,
+      "dist_edge_mm": 1.09,
+      "nearest_other": "R40",
+      "dist_other_edge_mm": 2.06,
+      "closer_to_other": false
+    },
+    {
+      "label": "MK1",
+      "owner": "MK1",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        134.38,
+        62.63
+      ],
+      "owner_xy": [
+        135.5,
+        65.75
+      ],
+      "dist_center_mm": 3.32,
+      "dist_edge_mm": 0.87,
+      "nearest_other": "C34",
+      "dist_other_edge_mm": 1.73,
+      "closer_to_other": false
+    },
+    {
+      "label": "MK2",
+      "owner": "MK2",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        134.38,
+        95.63
+      ],
+      "owner_xy": [
+        135.5,
+        98.75
+      ],
+      "dist_center_mm": 3.32,
+      "dist_edge_mm": 0.87,
+      "nearest_other": "U8",
+      "dist_other_edge_mm": 2.49,
+      "closer_to_other": false
+    },
+    {
+      "label": "D2",
+      "owner": "D2",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        141.98,
+        98.63
+      ],
+      "owner_xy": [
+        139.19,
+        97.92
+      ],
+      "dist_center_mm": 2.87,
+      "dist_edge_mm": 1.09,
+      "nearest_other": "C37",
+      "dist_other_edge_mm": 3.13,
+      "closer_to_other": false
+    },
+    {
+      "label": "C2",
+      "owner": "C2",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        153.32,
+        74.96
+      ],
+      "owner_xy": [
+        151.71,
+        75.66
+      ],
+      "dist_center_mm": 1.76,
+      "dist_edge_mm": 1.16,
+      "nearest_other": "U1",
+      "dist_other_edge_mm": 2.33,
+      "closer_to_other": false
+    },
+    {
+      "label": "C14",
+      "owner": "C14",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        118.76,
+        67.29
+      ],
+      "owner_xy": [
+        118.16,
+        68.7
+      ],
+      "dist_center_mm": 1.54,
+      "dist_edge_mm": 0.96,
+      "nearest_other": "C28",
+      "dist_other_edge_mm": 1.7,
+      "closer_to_other": false
+    },
+    {
+      "label": "C15",
+      "owner": "C15",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        124.93,
+        79.04
+      ],
+      "owner_xy": [
+        123.41,
+        77.45
+      ],
+      "dist_center_mm": 2.2,
+      "dist_edge_mm": 1.29,
+      "nearest_other": "R44",
+      "dist_other_edge_mm": 1.49,
+      "closer_to_other": false
+    },
+    {
+      "label": "C38",
+      "owner": "C38",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        122.93,
+        68.58
+      ],
+      "owner_xy": [
+        123.7,
+        70.41
+      ],
+      "dist_center_mm": 1.98,
+      "dist_edge_mm": 0.97,
+      "nearest_other": "C13",
+      "dist_other_edge_mm": 1.17,
+      "closer_to_other": false
+    },
+    {
+      "label": "R1",
+      "owner": "R1",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        138.28,
+        94.88
+      ],
+      "owner_xy": [
+        137.68,
+        93.47
+      ],
+      "dist_center_mm": 1.54,
+      "dist_edge_mm": 0.95,
+      "nearest_other": "D2",
+      "dist_other_edge_mm": 1.18,
+      "closer_to_other": false
+    },
+    {
+      "label": "R11",
+      "owner": "R11",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        147.03,
+        92.88
+      ],
+      "owner_xy": [
+        146.43,
+        91.47
+      ],
+      "dist_center_mm": 1.54,
+      "dist_edge_mm": 0.95,
+      "nearest_other": "U6",
+      "dist_other_edge_mm": 2.22,
+      "closer_to_other": false
+    },
+    {
+      "label": "R12",
+      "owner": "R12",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        132.08,
+        98.54
+      ],
+      "owner_xy": [
+        131.47,
+        100.42
+      ],
+      "dist_center_mm": 1.98,
+      "dist_edge_mm": 0.97,
+      "nearest_other": "R13",
+      "dist_other_edge_mm": 0.97,
+      "closer_to_other": false
+    },
+    {
+      "label": "R40",
+      "owner": "R40",
+      "kind": "refdes",
+      "layer": "F.Silkscreen",
+      "label_xy": [
+        126.52,
+        65.24
+      ],
+      "owner_xy": [
+        126.97,
+        67.17
+      ],
+      "dist_center_mm": 1.98,
+      "dist_edge_mm": 1.01,
+      "nearest_other": "U9",
+      "dist_other_edge_mm": 1.72,
+      "closer_to_other": false
+    },
+    {
+      "label": "U1",
+      "owner": "U1",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        150.75,
+        83.71
+      ],
+      "owner_xy": [
+        148.25,
+        83.71
+      ],
+      "dist_center_mm": 2.5,
+      "dist_edge_mm": 0.0,
+      "nearest_other": "C2",
+      "dist_other_edge_mm": 7.17,
+      "closer_to_other": false
+    },
+    {
+      "label": "U2",
+      "owner": "U2",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        112.92,
+        86.07
+      ],
+      "owner_xy": [
+        114.14,
+        85.84
+      ],
+      "dist_center_mm": 1.25,
+      "dist_edge_mm": 0.0,
+      "nearest_other": "R15",
+      "dist_other_edge_mm": 0.74,
+      "closer_to_other": false
+    },
+    {
+      "label": "U7",
+      "owner": "U7",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        112.94,
+        88.29
+      ],
+      "owner_xy": [
+        116.32,
+        89.19
+      ],
+      "dist_center_mm": 3.5,
+      "dist_edge_mm": 1.31,
+      "nearest_other": "RT1",
+      "dist_other_edge_mm": 0.04,
+      "closer_to_other": true
+    },
+    {
+      "label": "J1",
+      "owner": "J1",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        131.65,
+        105.1
+      ],
+      "owner_xy": [
+        132.0,
+        105.45
+      ],
+      "dist_center_mm": 0.5,
+      "dist_edge_mm": 0.0,
+      "nearest_other": "R12",
+      "dist_other_edge_mm": 3.75,
+      "closer_to_other": false
+    },
+    {
+      "label": "J2",
+      "owner": "J2",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        110.8,
+        80.12
+      ],
+      "owner_xy": [
+        111.55,
+        79.13
+      ],
+      "dist_center_mm": 1.25,
+      "dist_edge_mm": 0.0,
+      "nearest_other": "R15",
+      "dist_other_edge_mm": 4.4,
+      "closer_to_other": false
+    },
+    {
+      "label": "J3",
+      "owner": "J3",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        119.07,
+        98.55
+      ],
+      "owner_xy": [
+        119.07,
+        98.55
+      ],
+      "dist_center_mm": 0.0,
+      "dist_edge_mm": 0.0,
+      "nearest_other": "R33",
+      "dist_other_edge_mm": 5.2,
+      "closer_to_other": false
+    },
+    {
+      "label": "SW2",
+      "owner": "SW2",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        144.88,
+        64.76
+      ],
+      "owner_xy": [
+        143.63,
+        64.76
+      ],
+      "dist_center_mm": 1.25,
+      "dist_edge_mm": 0.0,
+      "nearest_other": "R7",
+      "dist_other_edge_mm": 3.85,
+      "closer_to_other": false
+    },
+    {
+      "label": "RT1",
+      "owner": "RT1",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        110.2,
+        89.39
+      ],
+      "owner_xy": [
+        111.7,
+        89.39
+      ],
+      "dist_center_mm": 1.5,
+      "dist_edge_mm": 0.0,
+      "nearest_other": "R36",
+      "dist_other_edge_mm": 0.67,
+      "closer_to_other": false
+    },
+    {
+      "label": "Q1",
+      "owner": "Q1",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        119.41,
+        94.01
+      ],
+      "owner_xy": [
+        120.19,
+        88.82
+      ],
+      "dist_center_mm": 5.25,
+      "dist_edge_mm": 3.87,
+      "nearest_other": "J3",
+      "dist_other_edge_mm": 0.0,
+      "closer_to_other": true
+    },
+    {
+      "label": "D4",
+      "owner": "D4",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        131.18,
+        100.67
+      ],
+      "owner_xy": [
+        128.43,
+        98.94
+      ],
+      "dist_center_mm": 3.25,
+      "dist_edge_mm": 1.44,
+      "nearest_other": "R12",
+      "dist_other_edge_mm": 0.0,
+      "closer_to_other": true
+    },
+    {
+      "label": "C1",
+      "owner": "C1",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        151.9,
+        69.3
+      ],
+      "owner_xy": [
+        151.9,
+        69.3
+      ],
+      "dist_center_mm": 0.0,
+      "dist_edge_mm": 0.0,
+      "nearest_other": "U4",
+      "dist_other_edge_mm": 1.78,
+      "closer_to_other": false
+    },
+    {
+      "label": "C6",
+      "owner": "C6",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        107.22,
+        85.44
+      ],
+      "owner_xy": [
+        107.22,
+        85.44
+      ],
+      "dist_center_mm": 0.0,
+      "dist_edge_mm": 0.0,
+      "nearest_other": "R16",
+      "dist_other_edge_mm": 1.53,
+      "closer_to_other": false
+    },
+    {
+      "label": "C7",
+      "owner": "C7",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        112.46,
+        83.38
+      ],
+      "owner_xy": [
+        115.7,
+        83.16
+      ],
+      "dist_center_mm": 3.25,
+      "dist_edge_mm": 2.79,
+      "nearest_other": "J2",
+      "dist_other_edge_mm": 0.0,
+      "closer_to_other": true
+    },
+    {
+      "label": "C8",
+      "owner": "C8",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        109.66,
+        86.46
+      ],
+      "owner_xy": [
+        109.66,
+        86.45
+      ],
+      "dist_center_mm": 0.0,
+      "dist_edge_mm": 0.0,
+      "nearest_other": "R16",
+      "dist_other_edge_mm": 0.77,
+      "closer_to_other": false
+    },
+    {
+      "label": "C13",
+      "owner": "C13",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        118.98,
+        69.52
+      ],
+      "owner_xy": [
+        121.91,
+        70.2
+      ],
+      "dist_center_mm": 3.0,
+      "dist_edge_mm": 2.03,
+      "nearest_other": "C16",
+      "dist_other_edge_mm": 0.23,
+      "closer_to_other": true
+    },
+    {
+      "label": "C16",
+      "owner": "C16",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        119.08,
+        67.54
+      ],
+      "owner_xy": [
+        118.41,
+        70.2
+      ],
+      "dist_center_mm": 2.75,
+      "dist_edge_mm": 2.21,
+      "nearest_other": "C14",
+      "dist_other_edge_mm": 0.71,
+      "closer_to_other": true
+    },
+    {
+      "label": "C17",
+      "owner": "C17",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        112.2,
+        72.4
+      ],
+      "owner_xy": [
+        115.7,
+        72.41
+      ],
+      "dist_center_mm": 3.5,
+      "dist_edge_mm": 3.05,
+      "nearest_other": "J2",
+      "dist_other_edge_mm": 2.19,
+      "closer_to_other": true
+    },
+    {
+      "label": "C18",
+      "owner": "C18",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        110.16,
+        74.43
+      ],
+      "owner_xy": [
+        115.16,
+        74.2
+      ],
+      "dist_center_mm": 5.0,
+      "dist_edge_mm": 4.09,
+      "nearest_other": "J2",
+      "dist_other_edge_mm": 0.0,
+      "closer_to_other": true
+    },
+    {
+      "label": "C28",
+      "owner": "C28",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        119.62,
+        65.55
+      ],
+      "owner_xy": [
+        120.41,
+        68.7
+      ],
+      "dist_center_mm": 3.25,
+      "dist_edge_mm": 2.45,
+      "nearest_other": "Q3",
+      "dist_other_edge_mm": 1.08,
+      "closer_to_other": true
+    },
+    {
+      "label": "C30",
+      "owner": "C30",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        116.29,
+        93.95
+      ],
+      "owner_xy": [
+        116.41,
+        91.7
+      ],
+      "dist_center_mm": 2.25,
+      "dist_edge_mm": 1.79,
+      "nearest_other": "J3",
+      "dist_other_edge_mm": 0.18,
+      "closer_to_other": true
+    },
+    {
+      "label": "C35",
+      "owner": "C35",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        146.58,
+        74.32
+      ],
+      "owner_xy": [
+        145.66,
+        74.7
+      ],
+      "dist_center_mm": 1.0,
+      "dist_edge_mm": 0.02,
+      "nearest_other": "U4",
+      "dist_other_edge_mm": 0.48,
+      "closer_to_other": false
+    },
+    {
+      "label": "C37",
+      "owner": "C37",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        136.98,
+        101.17
+      ],
+      "owner_xy": [
+        138.41,
+        100.7
+      ],
+      "dist_center_mm": 1.5,
+      "dist_edge_mm": 0.52,
+      "nearest_other": "MK2",
+      "dist_other_edge_mm": 0.17,
+      "closer_to_other": true
+    },
+    {
+      "label": "C41",
+      "owner": "C41",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        144.57,
+        68.17
+      ],
+      "owner_xy": [
+        141.16,
+        70.7
+      ],
+      "dist_center_mm": 4.25,
+      "dist_edge_mm": 3.26,
+      "nearest_other": "SW2",
+      "dist_other_edge_mm": 0.0,
+      "closer_to_other": true
+    },
+    {
+      "label": "R3",
+      "owner": "R3",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        149.46,
+        75.18
+      ],
+      "owner_xy": [
+        148.97,
+        75.17
+      ],
+      "dist_center_mm": 0.5,
+      "dist_edge_mm": 0.03,
+      "nearest_other": "R4",
+      "dist_other_edge_mm": 0.28,
+      "closer_to_other": false
+    },
+    {
+      "label": "R4",
+      "owner": "R4",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        150.56,
+        77.14
+      ],
+      "owner_xy": [
+        150.22,
+        75.17
+      ],
+      "dist_center_mm": 2.0,
+      "dist_edge_mm": 1.04,
+      "nearest_other": "U1",
+      "dist_other_edge_mm": 0.0,
+      "closer_to_other": true
+    },
+    {
+      "label": "R7",
+      "owner": "R7",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        147.48,
+        68.73
+      ],
+      "owner_xy": [
+        146.98,
+        68.73
+      ],
+      "dist_center_mm": 0.5,
+      "dist_edge_mm": 0.0,
+      "nearest_other": "U4",
+      "dist_other_edge_mm": 1.52,
+      "closer_to_other": false
+    },
+    {
+      "label": "R13",
+      "owner": "R13",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        133.88,
+        100.88
+      ],
+      "owner_xy": [
+        132.72,
+        100.42
+      ],
+      "dist_center_mm": 1.25,
+      "dist_edge_mm": 0.7,
+      "nearest_other": "MK2",
+      "dist_other_edge_mm": 0.0,
+      "closer_to_other": true
+    },
+    {
+      "label": "R14",
+      "owner": "R14",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        107.93,
+        83.48
+      ],
+      "owner_xy": [
+        108.72,
+        88.67
+      ],
+      "dist_center_mm": 5.25,
+      "dist_edge_mm": 4.28,
+      "nearest_other": "J2",
+      "dist_other_edge_mm": 0.23,
+      "closer_to_other": true
+    },
+    {
+      "label": "R24",
+      "owner": "R24",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        122.79,
+        99.24
+      ],
+      "owner_xy": [
+        125.72,
+        99.92
+      ],
+      "dist_center_mm": 3.0,
+      "dist_edge_mm": 2.46,
+      "nearest_other": "J3",
+      "dist_other_edge_mm": 0.0,
+      "closer_to_other": true
+    },
+    {
+      "label": "R30",
+      "owner": "R30",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        111.68,
+        93.96
+      ],
+      "owner_xy": [
+        111.67,
+        92.97
+      ],
+      "dist_center_mm": 1.0,
+      "dist_edge_mm": 0.53,
+      "nearest_other": "R32",
+      "dist_other_edge_mm": 1.58,
+      "closer_to_other": false
+    },
+    {
+      "label": "R31",
+      "owner": "R31",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        114.44,
+        95.95
+      ],
+      "owner_xy": [
+        113.98,
+        92.48
+      ],
+      "dist_center_mm": 3.5,
+      "dist_edge_mm": 2.61,
+      "nearest_other": "J3",
+      "dist_other_edge_mm": 0.4,
+      "closer_to_other": true
+    },
+    {
+      "label": "R32",
+      "owner": "R32",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        114.28,
+        97.88
+      ],
+      "owner_xy": [
+        113.72,
+        94.67
+      ],
+      "dist_center_mm": 3.25,
+      "dist_edge_mm": 2.28,
+      "nearest_other": "J3",
+      "dist_other_edge_mm": 0.0,
+      "closer_to_other": true
+    },
+    {
+      "label": "R33",
+      "owner": "R33",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        117.69,
+        96.15
+      ],
+      "owner_xy": [
+        115.22,
+        93.67
+      ],
+      "dist_center_mm": 3.5,
+      "dist_edge_mm": 2.54,
+      "nearest_other": "J3",
+      "dist_other_edge_mm": 0.0,
+      "closer_to_other": true
+    },
+    {
+      "label": "R38",
+      "owner": "R38",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        117.58,
+        63.17
+      ],
+      "owner_xy": [
+        117.47,
+        61.92
+      ],
+      "dist_center_mm": 1.25,
+      "dist_edge_mm": 0.32,
+      "nearest_other": "D7",
+      "dist_other_edge_mm": 1.74,
+      "closer_to_other": false
+    },
+    {
+      "label": "R41",
+      "owner": "R41",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        146.05,
+        71.77
+      ],
+      "owner_xy": [
+        143.72,
+        72.67
+      ],
+      "dist_center_mm": 2.5,
+      "dist_edge_mm": 1.87,
+      "nearest_other": "U4",
+      "dist_other_edge_mm": 0.0,
+      "closer_to_other": true
+    },
+    {
+      "label": "R42",
+      "owner": "R42",
+      "kind": "back_refdes",
+      "layer": "B.Silkscreen",
+      "label_xy": [
+        126.9,
+        62.08
+      ],
+      "owner_xy": [
+        129.68,
+        64.22
+      ],
+      "dist_center_mm": 3.5,
+      "dist_edge_mm": 2.49,
+      "nearest_other": "U9",
+      "dist_other_edge_mm": 3.44,
+      "closer_to_other": false
+    }
+  ]
+}

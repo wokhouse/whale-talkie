@@ -1,0 +1,24 @@
+{
+  "net_currents_a": {
+    "VBUS": 0.5,
+    "BAT": 0.5,
+    "SYS": 0.5,
+    "V33": 0.55,
+    "V18": 0.15
+  },
+  "exposed_pads": [
+    "U5.33",
+    "U8.11"
+  ],
+  "rf_nets": [],
+  "fast_nets": [
+    "BCLK",
+    "LRCLK",
+    "BOOT",
+    "MIC_CLK",
+    "RAW_CLK",
+    "CLK_DRV"
+  ],
+  "max_dt_c": 10.0,
+  "copper_oz": 1.0
+}
