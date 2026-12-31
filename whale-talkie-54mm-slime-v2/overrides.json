@@ -914,9 +914,12 @@
   "solver": {
     "angle_mode": "octilinear",
     "seeds": [
+      42,
+      7,
+      13,
       29
     ],
-    "alns_budget_ms": 180.0,
+    "alns_budget_ms": 250.0,
     "physarum_feedback_epochs": 2
   },
   "hooks": [
